@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Deal Radar v2.0 — 50/50 Venture Intelligence &amp; Sourcing Harness</title>
+<script src="./graph/bundle.js"></script>
+<script src="https://unpkg.com/cytoscape@3.30.2/dist/cytoscape.min.js" defer></script>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f8f9fa;
+    --border: #dadce0;
+    --text: #202124;
+    --muted: #5f6368;
+    --blue: #1a73e8;
+    --blue-soft: #e8f0fe;
+    --green: #137333;
+    --green-soft: #e6f4ea;
+    --amber: #b06000;
+    --amber-soft: #fef7e0;
+    --red: #c5221f;
+    --red-soft: #fce8e6;
+    --purple: #7627bb;
+    --purple-soft: #f3e8fd;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Google Sans", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  header {
+    border-bottom: 1px solid var(--border);
+    background: var(--bg);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+  .header-inner { max-width: 1080px; margin: 0 auto; padding: 14px 24px 0; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .kicker { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.9px; color: var(--blue); }
+  h1 { font-size: 20px; font-weight: 600; margin: 2px 0 3px; letter-spacing: -0.2px; }
+  .subtitle { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+  .badge-group { display: flex; gap: 8px; flex-wrap: wrap; }
+  .verdict-badge { font-size: 11.5px; font-weight: 700; padding: 4px 11px; border-radius: 999px; border: 1px solid; white-space: nowrap; }
+  .verdict-badge.PASS { background: var(--green-soft); color: var(--green); border-color: #b7dfc4; }
+  .verdict-badge.FLAG { background: var(--red-soft); color: var(--red); border-color: #f6aea9; }
+
+  .tabs { display: flex; gap: 4px; overflow-x: auto; margin-top: 2px; }
+  .tab-btn {
+    border: none; background: none; padding: 10px 15px; font-size: 13.8px; font-weight: 500;
+    color: var(--muted); cursor: pointer; border-bottom: 3px solid transparent; font-family: inherit; white-space: nowrap;
+  }
+  .tab-btn:hover { color: var(--text); background: var(--surface); border-radius: 6px 6px 0 0; }
+  .tab-btn.active { color: var(--blue); border-bottom-color: var(--blue); font-weight: 600; }
+
+  main { max-width: 1080px; margin: 0 auto; padding: 24px 24px 72px; }
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  .kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 20px; }
+  .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 11px 14px; }
+  .kpi-val { font-size: 21px; font-weight: 600; }
+  .kpi-val.blue { color: var(--blue); }
+  .kpi-val.green { color: var(--green); }
+  .kpi-val.amber { color: var(--amber); }
+  .kpi-lbl { font-size: 11.8px; color: var(--muted); margin-top: 2px; }
+
+  /* Tab 1: Linear Everyday Action Sheet */
+  .sheet-wrap {
+    max-width: 800px;
+    margin: 0 auto;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px 32px;
+    background: #fff;
+  }
+  .sheet-wrap h1 { font-size: 21px; margin: 0 0 8px; }
+  .sheet-wrap h2 { font-size: 16px; color: var(--blue); margin: 26px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  .sheet-wrap h3 { font-size: 15.5px; margin: 20px 0 5px; color: var(--text); }
+  .sheet-wrap ul { padding-left: 20px; margin: 6px 0 14px; }
+  .sheet-wrap li { margin-bottom: 6px; font-size: 14.5px; }
+  .sheet-wrap a { color: var(--blue); text-decoration: none; }
+  .sheet-wrap a:hover { text-decoration: underline; }
+  .sheet-wrap code { background: var(--surface); padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+  .sheet-wrap hr { border: none; border-top: 1px solid var(--border); margin: 16px 0; }
+
+  /* Pills & Cards */
+  .pill { display: inline-block; font-size: 11px; font-weight: 600; padding: 2px 9px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); color: var(--muted); }
+  .pill.blue { background: var(--blue-soft); border-color: #c2d7fa; color: var(--blue); }
+  .pill.green { background: var(--green-soft); border-color: #b7dfc4; color: var(--green); }
+  .pill.amber { background: var(--amber-soft); border-color: #f6dc8d; color: var(--amber); }
+  .pill.purple { background: var(--purple-soft); border-color: #dec2f7; color: var(--purple); }
+
+  .section-title { font-size: 16px; font-weight: 600; margin: 24px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  .section-title:first-child { margin-top: 0; }
+
+  .thesis-card, .deal-card {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    background: #fff;
+  }
+  .thesis-card.enterprise { border-left: 4px solid var(--blue); }
+  .thesis-card.physical { border-left: 4px solid var(--green); }
+  .deal-card.t1 { border-left: 4px solid var(--blue); }
+  .deal-card.conflict { border-left: 4px solid var(--amber); background: #fffdf7; }
+
+  .card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+  .card-title { font-size: 16px; font-weight: 600; }
+  .card-title a { color: var(--text); text-decoration: none; }
+  .card-title a:hover { color: var(--blue); text-decoration: underline; }
+  .badges { display: flex; gap: 6px; flex-wrap: wrap; }
+
+  .deal-card ul, .thesis-card ul { margin: 8px 0 0; padding-left: 20px; font-size: 14px; }
+  .deal-card li, .thesis-card li { margin-bottom: 5px; }
+
+  .sources-row { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; font-size: 12.2px; }
+  .sources-row a { color: var(--blue); text-decoration: none; background: var(--blue-soft); padding: 2px 9px; border-radius: 6px; }
+  .sources-row a:hover { text-decoration: underline; }
+
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; padding: 12px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; margin-bottom: 16px; }
+  .filters input[type="search"] { flex: 1 1 220px; padding: 7px 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 13.5px; font-family: inherit; background: #fff; }
+  .filters select { padding: 7px 10px; border: 1px solid var(--border); border-radius: 8px; font-size: 13px; font-family: inherit; background: #fff; }
+  .chip-toggle { font-size: 12.5px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--border); background: #fff; cursor: pointer; user-select: none; }
+  .chip-toggle.on { background: var(--blue-soft); border-color: #aac7f7; color: var(--blue); font-weight: 600; }
+
+  .clean-list { list-style: none; padding: 0; margin: 0; }
+  .clean-list li { padding: 10px 14px; border: 1px solid #e8eaed; border-radius: 8px; margin-bottom: 8px; background: #fff; font-size: 13.8px; }
+  .clean-list a { color: var(--blue); text-decoration: none; font-weight: 500; }
+  .clean-list a:hover { text-decoration: underline; }
+  .meta-line { font-size: 12px; color: var(--muted); margin-top: 3px; }
+
+  .graph-wrap { display: grid; grid-template-columns: 1fr 310px; gap: 16px; align-items: start; margin-top: 12px; }
+  @media (max-width: 900px) { .graph-wrap { grid-template-columns: 1fr; } }
+  #cy { height: 560px; border: 1px solid var(--border); border-radius: 10px; background: #fbfcfd; }
+  .inspector { border: 1px solid var(--border); border-radius: 10px; padding: 16px; background: var(--surface); min-height: 220px; font-size: 13.5px; }
+  .inspector h3 { margin: 0 0 8px; font-size: 15px; }
+  .legend { display: flex; gap: 10px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div class="top-row">
+      <div>
+        <div class="kicker">Deal Radar v2.0 · 7-Seat Venture Intelligence Harness (50/50 Enterprise &amp; Physical Deep Tech)</div>
+        <h1>India–US Corridor · Thesis, Discovery, Dossiers &amp; Watchdog</h1>
+        <p class="subtitle" id="subline">Loading verified run...</p>
+      </div>
+      <div class="badge-group">
+        <div id="verdictBadge" class="verdict-badge PASS">VERIFIER: LOADING</div>
+      </div>
+    </div>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="sheet">1. Everyday Action Sheet</button>
+      <button class="tab-btn" data-tab="theses">2. Frontier &amp; Thesis Ledger (50/50)</button>
+      <button class="tab-btn" data-tab="deals">3. Discovery &amp; VC Dossiers</button>
+      <button class="tab-btn" data-tab="watchdog">4. Watchdog, Graph &amp; Blind Audit</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- TAB 1: EVERYDAY ACTION SHEET (DEFAULT LANDING) -->
+  <section id="tab-sheet" class="panel active">
+    <div class="kpi-row" id="kpiRow"></div>
+    <div class="sheet-wrap" id="dailySheet"></div>
+  </section>
+
+  <!-- TAB 2: FRONTIER & THESIS LEDGER (6 SECTORS 50/50) + RAW BUILDER FEEDS -->
+  <section id="tab-theses" class="panel">
+    <h2 class="section-title">Pillar 1 — Enterprise AI, Databases &amp; Cyber (50% Protected Quota)</h2>
+    <div id="thesesEnterprise"></div>
+
+    <h2 class="section-title">Pillar 2 — Physical Deep Tech, Industrials, Space &amp; Defense (50% Protected Quota)</h2>
+    <div id="thesesPhysical"></div>
+
+    <h2 class="section-title">Live Niche YouTube Builder &amp; Factory Channels (@RuntimeBRT, Circuit Digest, GPU MODE, AI Engineer)</h2>
+    <ul class="clean-list" id="ytList"></ul>
+
+    <h2 class="section-title">Live GitHub Star Velocity (&lt;6 Months Old Repos — Sorted by Stars/Week)</h2>
+    <ul class="clean-list" id="ghList"></ul>
+
+    <h2 class="section-title">Live Hugging Face Trending Models (Separate from Papers)</h2>
+    <ul class="clean-list" id="hfList"></ul>
+
+    <h2 class="section-title">Live Hacker News &amp; Fresh arXiv Papers</h2>
+    <ul class="clean-list" id="hnArxivList"></ul>
+  </section>
+
+  <!-- TAB 3: DISCOVERY & VC DOSSIER EXPLORER -->
+  <section id="tab-deals" class="panel">
+    <div class="filters">
+      <input type="search" id="searchInput" placeholder="Search company, founder, Postgres, CUDA, Jetson, actuator, Coimbatore..." />
+      <select id="pillarFilter">
+        <option value="all">Both Pillars (50/50)</option>
+        <option value="enterprise">Enterprise AI, DB &amp; Cyber</option>
+        <option value="physical">Physical Deep Tech, Defense &amp; Industrials</option>
+      </select>
+      <select id="tierFilter">
+        <option value="all">All Tiers</option>
+        <option value="Tier 1: Outreach Today">Tier 1: Outreach Today (1–3)</option>
+        <option value="Tier 2: Radar & Movement">Tier 2: Radar &amp; Movement</option>
+        <option value="Tier 3: Silent Memory">Tier 3: Silent Graph Memory</option>
+        <option value="Conflict Flagged">Portfolio Conflicts Caught</option>
+      </select>
+      <span class="chip-toggle" id="gapToggle">Portfolio Gap Only</span>
+      <span class="chip-toggle" id="corridorToggle">India–US Corridor Only</span>
+    </div>
+    <div id="dealCount" class="subtitle" style="margin-bottom:10px;"></div>
+    <div id="dealList"></div>
+  </section>
+
+  <!-- TAB 4: WATCHDOG, KNOWLEDGE GRAPH & BLIND VERIFIER AUDIT -->
+  <section id="tab-watchdog" class="panel">
+    <h2 class="section-title">2-Stage Blind Adversarial Verifier Scorecard</h2>
+    <ul class="clean-list" id="verifierChecks"></ul>
+
+    <h2 class="section-title">Clock B — Per-Company Live Website &amp; Hiring Watchdog (Job 4 Snapshots)</h2>
+    <ul class="clean-list" id="watchdogList"></ul>
+
+    <h2 class="section-title">Entity Knowledge Graph (Tier 1/2 Startups, 6 Balanced Sectors, Founders, Grants &amp; Conflicts)</h2>
+    <div class="legend">
+      <span><span class="dot" style="background:#1a73e8"></span>Tier 1 Outreach</span>
+      <span><span class="dot" style="background:#5f6368"></span>Tier 2 Radar</span>
+      <span><span class="dot" style="background:#d93025"></span>Portfolio Conflict</span>
+      <span><span class="dot" style="background:#137333"></span>6 Balanced Sectors</span>
+      <span><span class="dot" style="background:#7627bb"></span>Accelerator (YC)</span>
+      <span><span class="dot" style="background:#b06000"></span>Grant / Pilot</span>
+      <span><span class="dot" style="background:#00897b"></span>Founder</span>
+    </div>
+    <div class="graph-wrap">
+      <div id="cy"></div>
+      <div class="inspector" id="inspector">
+        <h3>Node Inspector</h3>
+        <p style="color:var(--muted);">Click any startup, sector, founder, grant, or portfolio conflict node to inspect its signal stack, timeline, and sources.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+const D = window.DEAL_RADAR_DATA || { meta: { counts: {}, desks_status: {} }, verifier: { verdict: 'PENDING', checks: [] }, theses: [], nodes: [], edges: [] };
+const companies = (D.nodes || []).filter(n => n.type === 'company');
+
+function esc(s) {
+  return String(s || '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+}
+
+// Header & KPIs
+const c = D.meta.counts || {};
+document.getElementById('subline').textContent =
+  `Run: ${D.meta.run_date || 'N/A'} · ${c.companies || 0} startups (${c.enterprise_companies || 0} Enterprise / ${c.physical_companies || 0} Physical) · ${c.total_nodes || 0} nodes · ${c.total_edges || 0} edges`;
+
+const vb = document.getElementById('verdictBadge');
+vb.textContent = `BLIND VERIFIER: ${D.verifier.verdict || 'PENDING'}`;
+vb.className = `verdict-badge ${D.verifier.verdict === 'PASS' ? 'PASS' : 'FLAG'}`;
+
+const kpis = [
+  { val: c.tier1_outreach || 0, lbl: 'Tier 1: Outreach Today (Cap 3)', cls: 'blue' },
+  { val: c.tier2_radar || 0, lbl: 'Tier 2: Radar & Movement', cls: '' },
+  { val: c.tier3_silent || 0, lbl: 'Tier 3: Silent Graph Memory', cls: '' },
+  { val: c.conflict_flagged || 0, lbl: 'Portfolio Conflicts Caught', cls: 'amber' },
+  { val: (D.theses || []).length, lbl: 'Living Frontier Theses (50/50)', cls: 'green' },
+  { val: (D.meta.desks_status || {}).watchdog_live_200 || 0, lbl: 'Watchdog Live Snapshots', cls: '' }
+];
+document.getElementById('kpiRow').innerHTML = kpis.map(k =>
+  `<div class="kpi"><div class="kpi-val ${k.cls}">${k.val}</div><div class="kpi-lbl">${esc(k.lbl)}</div></div>`
+).join('');
+
+// Tab 1: Everyday Action Sheet
+document.getElementById('dailySheet').innerHTML = D.daily_sheet_html || '<p>No daily sheet found.</p>';
+
+// Tab 2: Theses + Live Frontier Feeds
+function renderThesisCard(t) {
+  const ev = (t.evidence || []).map(e => `<a href="${esc(e.url)}" target="_blank">↗ ${esc(e.label)}</a>`).join('');
+  return `
+    <div class="thesis-card ${esc(t.pillar)}">
+      <div class="card-head">
+        <div class="card-title">${esc(t.title)}</div>
+        <div class="badges">
+          <span class="pill blue">${esc(t.sector_name)}</span>
+          <span class="pill green">${esc(t.lifecycle)}</span>
+          <span class="pill purple">${esc(t.direction)}</span>
+        </div>
+      </div>
+      <ul>
+        <li><strong>Plain-English Shift:</strong> ${esc(t.plain_english)}</li>
+        <li><strong>What breaks or gets commoditized:</strong> ${esc(t.what_breaks_or_dies)}</li>
+      </ul>
+      <div class="sources-row">${ev}</div>
+    </div>`;
+}
+document.getElementById('thesesEnterprise').innerHTML = (D.theses || []).filter(t => t.pillar === 'enterprise').map(renderThesisCard).join('');
+document.getElementById('thesesPhysical').innerHTML = (D.theses || []).filter(t => t.pillar === 'physical').map(renderThesisCard).join('');
+
+document.getElementById('ytList').innerHTML = (D.youtube_videos || []).map(v =>
+  `<li><span class="pill ${v.pillar === 'physical' ? 'green' : 'blue'}">${esc(v.channel)}</span> <span class="pill">${esc((v.published || '').slice(0,10))}</span> <a href="${esc(v.url)}" target="_blank">${esc(v.title)}</a></li>`
+).join('');
+
+document.getElementById('ghList').innerHTML = (D.github_repos || []).slice(0, 12).map(r =>
+  `<li><a href="${esc(r.url)}" target="_blank">${esc(r.full_name)}</a> <span class="pill blue">${r.stars_per_week} ★/wk</span> <span class="pill">${r.stars}★ in ${r.age_days}d</span> <span class="pill">${esc(r.language || 'Multi')}</span>
+   <div class="meta-line">${esc(r.description || '')}</div></li>`
+).join('');
+
+document.getElementById('hfList').innerHTML = (D.hf_models || []).map(m =>
+  `<li><a href="${esc(m.url)}" target="_blank">${esc(m.id)}</a> <span class="pill purple">${esc(m.pipeline_tag || 'model')}</span> <span class="pill">${m.likes} likes</span></li>`
+).join('');
+
+const hnItems = (D.hn_stories || []).slice(0, 8).map(h =>
+  `<li><span class="pill blue">HN · ${h.points} pts</span> <a href="${esc(h.hn_url)}" target="_blank">${esc(h.title)}</a></li>`
+);
+const axItems = (D.arxiv_papers || []).slice(0, 8).map(p =>
+  `<li><span class="pill green">arXiv · ${esc((p.published || '').slice(0,10))}</span> <a href="${esc(p.url)}" target="_blank">${esc(p.title)}</a></li>`
+);
+document.getElementById('hnArxivList').innerHTML = hnItems.concat(axItems).join('');
+
+// Tab 3: Deals Filter
+let gapOnly = false, corOnly = false;
+const gBtn = document.getElementById('gapToggle'), cBtn = document.getElementById('corridorToggle');
+gBtn.onclick = () => { gapOnly = !gapOnly; gBtn.classList.toggle('on', gapOnly); renderDeals(); };
+cBtn.onclick = () => { corOnly = !corOnly; cBtn.classList.toggle('on', corOnly); renderDeals(); };
+document.getElementById('searchInput').oninput = renderDeals;
+document.getElementById('pillarFilter').onchange = renderDeals;
+document.getElementById('tierFilter').onchange = renderDeals;
+
+function renderDeals() {
+  const q = document.getElementById('searchInput').value.trim().toLowerCase();
+  const pil = document.getElementById('pillarFilter').value;
+  const tier = document.getElementById('tierFilter').value;
+
+  const list = companies.filter(co => {
+    if (pil !== 'all' && co.pillar !== pil) return false;
+    if (tier !== 'all' && co.tier !== tier) return false;
+    if (gapOnly && (!co.portfolio_gap_fit || co.conflict_with)) return false;
+    if (corOnly && !co.corridor_fit) return false;
+    if (q && !JSON.stringify(co).toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  document.getElementById('dealCount').textContent = `Showing ${list.length} of ${companies.length} tracked startups`;
+  document.getElementById('dealList').innerHTML = list.map(co => {
+    const cls = co.conflict_with ? 'conflict' : (co.tier === 'Tier 1: Outreach Today' ? 't1' : '');
+    const mainUrl = co.website || (co.sources && co.sources[0] && co.sources[0].url) || '#';
+    const badges = [
+      `<span class="pill blue">${esc(co.tier)}</span>`,
+      `<span class="pill">${esc(co.pillar === 'enterprise' ? 'Enterprise AI' : 'Physical Deep Tech')}</span>`,
+      `<span class="pill">${esc(co.stage)}</span>`,
+      co.batch ? `<span class="pill purple">${esc(co.batch)}</span>` : '',
+      co.portfolio_gap_fit && !co.conflict_with ? `<span class="pill green">Portfolio Gap</span>` : '',
+      co.corridor_fit ? `<span class="pill green">India–US Corridor</span>` : '',
+      co.conflict_with ? `<span class="pill amber">CONFLICT: ${esc(co.conflict_with.portfolio_company)}</span>` : ''
+    ].filter(Boolean).join('');
+
+    const founders = (co.founders || []).map(f => f.url ? `<a href="${esc(f.url)}" target="_blank">${esc(f.name)}</a>` : esc(f.name)).join(', ');
+    const srcLinks = (co.sources || []).slice(0, 4).map(s => `<a href="${esc(s.url)}" target="_blank">↗ ${esc(s.desk)} · ${esc(s.label.slice(0, 38))}</a>`).join('');
+
+    return `
+      <div class="deal-card ${cls}">
+        <div class="card-head">
+          <div class="card-title"><a href="${esc(mainUrl)}" target="_blank">${esc(co.name)}</a></div>
+          <div class="badges">${badges}</div>
+        </div>
+        <ul>
+          <li><strong>Sector:</strong> ${esc(co.desk)} · ${esc(co.sector_name)} &nbsp;|&nbsp; <strong>Score:</strong> ${co.signal_score}/100 (${co.signal_count} signals)</li>
+          <li><strong>What they build:</strong> ${esc(co.plain_problem || co.summary || co.one_liner)}</li>
+          ${founders ? `<li><strong>Founders:</strong> ${founders}</li>` : ''}
+          ${co.claimed_vs_verified ? `<li><strong>Claimed vs. Verified:</strong> ${esc(co.claimed_vs_verified)}</li>` : ''}
+          <li><strong>Bull case:</strong> ${esc(co.bull_case)}</li>
+          <li><strong>What could break:</strong> ${esc(co.what_could_break)}</li>
+          ${co.contact ? `<li><strong>Contact &amp; Warm Path:</strong> ${esc(co.contact)} · <em>${esc(co.warm_path)}</em></li>` : ''}
+        </ul>
+        <div class="sources-row">${srcLinks}</div>
+      </div>`;
+  }).join('');
+}
+renderDeals();
+
+// Tab 4: Verifier, Watchdog & Graph
+const allChecks = (D.verifier.checks || []).concat(D.verifier.blind_agent_checks || []);
+document.getElementById('verifierChecks').innerHTML = allChecks.map(chk =>
+  `<li><span class="pill ${chk.status === 'PASS' ? 'green' : 'amber'}">${esc(chk.status)}</span> <strong>${esc(chk.id)} — ${esc(chk.name)}</strong>
+   <div class="meta-line">${esc(chk.detail)}</div></li>`
+).join('');
+
+document.getElementById('watchdogList').innerHTML = (D.watchdog_deltas || []).map(w =>
+  `<li><span class="pill ${w.http_status === 200 ? 'green' : 'amber'}">${esc(w.event_type)} (HTTP ${w.http_status || 'ERR'})</span>
+   <strong><a href="${esc(w.url)}" target="_blank">${esc(w.company)}</a></strong> — ${esc((w.surface && w.surface.title) || w.note)}
+   <div class="meta-line">${esc(w.note)} · Checked: ${esc((w.checked_at || '').slice(0,19).replace('T',' '))} UTC</div></li>`
+).join('');
+
+let cyInit = false;
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+    if (btn.dataset.tab === 'watchdog' && !cyInit) { initGraph(); cyInit = true; }
+  });
+});
+
+function initGraph() {
+  const container = document.getElementById('cy');
+  if (typeof cytoscape === 'undefined') {
+    container.innerHTML = '<p style="padding:20px;color:#5f6368;">Cytoscape CDN unavailable offline — all tables and Everyday Action Sheet remain fully functional.</p>';
+    return;
+  }
+  const keepCompanies = new Set(companies.filter(x => x.tier !== 'Tier 3: Silent Memory').slice(0, 24).map(x => x.id));
+  const nodeMap = new Map(D.nodes.map(n => [n.id, n]));
+  const subEdges = (D.edges || []).filter(e => keepCompanies.has(e.source) || keepCompanies.has(e.target));
+  const keepIds = new Set(keepCompanies);
+  subEdges.forEach(e => { keepIds.add(e.source); keepIds.add(e.target); });
+
+  const elements = [];
+  keepIds.forEach(id => {
+    const n = nodeMap.get(id);
+    if (!n) return;
+    let color = '#5f6368', size = 24;
+    if (n.type === 'company') {
+      color = n.conflict_with ? '#d93025' : (n.tier === 'Tier 1: Outreach Today' ? '#1a73e8' : '#5f6368');
+      size = n.tier === 'Tier 1: Outreach Today' ? 40 : 26;
+    } else if (n.type === 'layer') { color = '#137333'; size = 32; }
+    else if (n.type === 'accelerator') { color = '#7627bb'; size = 26; }
+    else if (n.type === 'grant') { color = '#b06000'; size = 22; }
+    else if (n.type === 'founder') { color = '#00897b'; size = 18; }
+    else if (n.type === 'portfolio') { color = '#d93025'; size = 30; }
+    elements.push({ data: { id: n.id, label: (n.label || n.name || n.id).slice(0, 28), color, size, raw: n } });
+  });
+  subEdges.forEach(e => {
+    if (keepIds.has(e.source) && keepIds.has(e.target)) elements.push({ data: { id: e.id, source: e.source, target: e.target } });
+  });
+
+  const cy = cytoscape({
+    container,
+    elements,
+    style: [
+      { selector: 'node', style: { 'background-color': 'data(color)', 'label': 'data(label)', 'width': 'data(size)', 'height': 'data(size)', 'font-size': 10, 'color': '#202124', 'text-valign': 'bottom', 'text-margin-y': 4 } },
+      { selector: 'edge', style: { 'width': 1.3, 'line-color': '#dadce0', 'target-arrow-color': '#bdc1c6', 'target-arrow-shape': 'triangle', 'curve-style': 'bezier' } }
+    ],
+    layout: { name: 'cose', animate: false, nodeRepulsion: 9000, idealEdgeLength: 85 }
+  });
+
+  cy.on('tap', 'node', evt => {
+    const n = evt.target.data('raw');
+    const ins = document.getElementById('inspector');
+    const links = (n.sources || []).map(s => `<div style="margin-top:4px;"><a href="${esc(s.url)}" target="_blank">↗ ${esc(s.label)}</a></div>`).join('');
+    ins.innerHTML = `
+      <span class="pill blue">${esc(n.type.toUpperCase())}</span>
+      <h3 style="margin-top:8px;">${esc(n.name || n.label)}</h3>
+      ${n.tier ? `<div><strong>Tier:</strong> ${esc(n.tier)} · <strong>Score:</strong> ${n.signal_score}/100</div>` : ''}
+      ${n.sector_name ? `<div style="margin-top:4px;"><strong>Sector:</strong> ${esc(n.sector_name)}</div>` : ''}
+      ${n.conflict_with ? `<div style="margin-top:6px;color:#b06000;"><strong>Conflict:</strong> Overlaps ${esc(n.conflict_with.portfolio_company)}</div>` : ''}
+      ${n.plain_problem || n.summary || n.gap_note ? `<p style="margin-top:8px;">${esc(n.plain_problem || n.summary || n.gap_note)}</p>` : ''}
+      ${n.contact ? `<p><strong>Contact:</strong> ${esc(n.contact)}</p>` : ''}
+      ${links}
+    `;
+  });
+}
+</script>
+</body>
+</html>

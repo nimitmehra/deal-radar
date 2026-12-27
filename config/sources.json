@@ -1,0 +1,97 @@
+{
+  "clock_a_ecosystem_radar": {
+    "yc_bookface": {
+      "batches": ["W26", "P26", "S26", "F26"],
+      "queries": [
+        "postgres",
+        "database",
+        "CUDA",
+        "compiler",
+        "kernel",
+        "agent security",
+        "guardrail",
+        "cybersecurity",
+        "Verilog",
+        "analog",
+        "RL environment",
+        "robotics",
+        "actuator",
+        "motor",
+        "manufacturing",
+        "CNC",
+        "magnet",
+        "drone",
+        "autonomous",
+        "radar",
+        "defense",
+        "spacecraft",
+        "India"
+      ]
+    },
+    "github_velocity_young_repos": {
+      "created_after": "2026-06-25",
+      "queries": [
+        "postgres OR database agent created:>2026-06-25 stars:>25",
+        "cuda OR triton kernel inference created:>2026-06-25 stars:>30",
+        "agent security OR guardrail OR sandbox mcp created:>2026-06-25 stars:>30",
+        "robotics OR teleoperation OR actuator OR ros2 created:>2026-06-25 stars:>20",
+        "drone OR uav OR px4 OR jetson autonomous created:>2026-06-25 stars:>15",
+        "verilog OR fpga OR eda ai created:>2026-06-25 stars:>15"
+      ]
+    },
+    "hacker_news": {
+      "queries": [
+        "Show HN postgres OR database OR storage",
+        "Show HN cuda OR kernel OR compiler OR rust",
+        "Show HN agent security OR sandbox OR guardrail",
+        "Show HN robotics OR hardware OR fpga OR drone",
+        "Launch YC"
+      ]
+    },
+    "technical_subreddits": [
+      {"sub": "LocalLLaMA", "pillar": "enterprise", "sector": "ent-models-data"},
+      {"sub": "Database", "pillar": "enterprise", "sector": "ent-db-compute"},
+      {"sub": "netsec", "pillar": "enterprise", "sector": "ent-agents-cyber"},
+      {"sub": "CredibleDefense", "pillar": "physical", "sector": "phy-defense-ew"},
+      {"sub": "robotics", "pillar": "physical", "sector": "phy-robotics-industrials"},
+      {"sub": "PLC", "pillar": "physical", "sector": "phy-robotics-industrials"}
+    ],
+    "youtube_builder_channels": [
+      {"name": "RuntimeBRT", "handle": "RuntimeBRT", "pillar": "physical", "note": "India hard physical & deep-tech daily white pill"},
+      {"name": "Circuit Digest", "handle": "CircuitDigest", "pillar": "physical", "note": "Indian electronics & drone factory walkthroughs"},
+      {"name": "GPU MODE", "handle": "GPUMode", "pillar": "enterprise", "note": "CUDA, Triton, compiler & low-level inference builders"},
+      {"name": "AI Engineer", "handle": "aiDotEngineer", "pillar": "enterprise", "note": "Enterprise agent infra, evals, DBs & runtimes"}
+    ],
+    "huggingface_models": {
+      "endpoint": "https://huggingface.co/api/models?sort=trendingScore&direction=-1&limit=12"
+    },
+    "arxiv_queries": [
+      "cat:cs.DB AND (ti:agent OR ti:branch OR ti:serverless)",
+      "cat:cs.CR AND ti:agent",
+      "ti:\"vision-language\" AND (ti:drone OR ti:robot)",
+      "ti:\"GPS-denied\" OR ti:\"counter-UAS\""
+    ],
+    "rss_feeds": [
+      {"name": "Entrackr", "url": "https://entrackr.com/feed/", "region": "India"},
+      {"name": "Inc42", "url": "https://inc42.com/feed/", "region": "India"},
+      {"name": "TechCrunch Startups", "url": "https://techcrunch.com/category/startups/feed/", "region": "Global"},
+      {"name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "region": "Global"},
+      {"name": "Breaking Defense", "url": "https://breakingdefense.com/feed/", "region": "Global Defense"},
+      {"name": "DefenseScoop", "url": "https://defensescoop.com/feed/", "region": "US Defense"},
+      {"name": "The Robot Report", "url": "https://www.therobotreport.com/feed/", "region": "Robotics & Industrials"},
+      {"name": "SpaceNews", "url": "https://spacenews.com/feed/", "region": "Space & Aero"}
+    ],
+    "conferences_and_rl_boards_monitored": [
+      "Mercor / Scale Outlier / Surge AI expert-RL job boards (Model training leading indicator)",
+      "IMTEX Bengaluru (Machine tools, CNC, motors, industrial automation)",
+      "electronica India & productronica India (Embedded, sensors, power electronics)",
+      "Aero India iDEX Pavilion & Bengaluru Space Expo",
+      "PGConf / VLDB / OSDI (Database & distributed systems)",
+      "Black Hat Arsenal & Nullcon Goa (Open-source cyber & agent security)"
+    ]
+  },
+  "clock_b_entity_watchdog": {
+    "description": "Weekly state-diff polling of tracked Tier-1 & Tier-2 startup websites, careers pages, and repos to catch silent pivots, hiring jumps, commercialization, or 12-month stalls.",
+    "silence_stall_days": 365
+  }
+}

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Deal Radar v2.0 — How the System Works (Plain-English HLD)</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f8f9fa;
+    --border: #dadce0;
+    --text: #202124;
+    --muted: #5f6368;
+    --blue: #1a73e8;
+    --blue-soft: #e8f0fe;
+    --green: #137333;
+    --green-soft: #e6f4ea;
+    --amber: #b06000;
+    --amber-soft: #fef7e0;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Google Sans", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 28px 80px;
+  }
+
+  .kicker {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--blue);
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: 27px;
+    font-weight: 600;
+    line-height: 1.24;
+    letter-spacing: -0.35px;
+    margin: 0 0 10px 0;
+  }
+  .subtitle {
+    font-size: 15px;
+    color: var(--muted);
+    margin: 0 0 24px 0;
+  }
+
+  h2 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin: 40px 0 14px 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  .step-tag {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.9px;
+    color: var(--blue);
+    margin-bottom: 4px;
+  }
+
+  h3 {
+    font-size: 15.5px;
+    font-weight: 600;
+    margin: 24px 0 8px 0;
+    color: var(--text);
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  p { margin: 0 0 13px 0; }
+  ul, ol { margin: 0 0 16px 0; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  li:last-child { margin-bottom: 0; }
+  strong { font-weight: 600; color: #111827; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.88em;
+    background: var(--surface);
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+
+  .summary-box {
+    border: 1.5px solid var(--blue);
+    background: var(--blue-soft);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin: 20px 0 28px 0;
+    break-inside: avoid;
+  }
+  .summary-box h3 {
+    margin-top: 0;
+    color: var(--blue);
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+  }
+
+  .callout {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--blue);
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 18px 0 22px 0;
+    break-inside: avoid;
+  }
+  .callout.green { background: var(--green-soft); border-color: #b7dfc4; border-left-color: var(--green); }
+  .callout.amber { background: var(--amber-soft); border-color: #f6dc8d; border-left-color: var(--amber); }
+  .callout-title { font-weight: 700; font-size: 13.5px; margin-bottom: 6px; }
+
+  .diagram-card {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    background: #fff;
+    margin: 20px 0 28px 0;
+  }
+  .diagram-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  footer {
+    margin-top: 44px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
+  @page { size: A4 portrait; margin: 17mm 18mm; }
+  @media print {
+    body { font-size: 11pt; line-height: 1.55; }
+    main { max-width: none; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <div class="kicker">Deal Radar v2.0 · High-Level Design (HLD) · Linear Walkthrough</div>
+  <h1>How Deal Radar Works: From Raw Early Signals to Your 5-Minute Morning Action Sheet</h1>
+  <p class="subtitle">Written in plain English so one calm, top-to-bottom read gives any human partner or new AI coding agent full context on the system.</p>
+
+  <div class="summary-box">
+    <h3>The Whole System in One Minute</h3>
+    <ul>
+      <li><strong>What problem it solves:</strong> By the time a startup appears on Crunchbase or TechCrunch, the seed round is already over. Deal Radar spots frontier shifts and new companies 6–12 months earlier, then keeps tracking them quietly even when there is no news.</li>
+      <li><strong>Equal 50/50 coverage:</strong> Half the system hunts <strong>Enterprise AI, Databases &amp; Cyber</strong>; the other half hunts <strong>Physical Deep Tech, Defense, Space, Robotics &amp; Industrials</strong> across the India–US corridor.</li>
+      <li><strong>Clean division of labor:</strong> Python scripts handle everything with an exact answer (fetching feeds, measuring GitHub star velocity, diffing websites, checking portfolio conflicts). Isolated AI agents handle everything requiring judgment (reading context, separating real builders from hype, writing plain-English cards, and fact-checking).</li>
+      <li><strong>Built for action, not noise:</strong> Every morning the system filters hundreds of raw signals down to <strong>at most 1 to 3 startups to reach out to today</strong>—audited by a blind adversarial verifier that blocks weak or unsourced claims.</li>
+    </ul>
+  </div>
+
+  <h2><span class="step-tag">Visual Flow</span>How Information Moves Top to Bottom</h2>
+  <p>Read the diagram below straight down from Step 1 to Step 5. If the blind verifier catches any factual error, exaggeration, or portfolio conflict at Step 4, it stamps <code>FLAG</code> and sends the brief back to Step 3 to be fixed before you ever see it.</p>
+
+  <div class="diagram-card">
+    <img src="./hld.svg" alt="Deal Radar v2.0 Vertical 5-Step Flow" />
+  </div>
+
+  <!-- SECTION 1 -->
+  <h2><span class="step-tag">Part 1 · The 4 Jobs</span>Why Most Sourcing Tools Fail—and What We Track Instead</h2>
+  <p>A real venture research team does four separate jobs. Mixing them into one generic news scraper creates noise, so Deal Radar separates them cleanly:</p>
+  <ol>
+    <li><strong>Job 1 — Build Thesis (Where is the frontier moving?):</strong> Spot where capabilities just flipped (new compact models, formal GPU kernel verification, AI-driven cyberattacks, Ukraine/West Asia battlefield lessons, and what frontier labs are hiring human data contractors to train next).</li>
+    <li><strong>Job 2 — Discover New Companies (Who just set up to solve those problems?):</strong> Catch builders leaving top labs, launching fast-growing open-source code, winning government innovation grants, filming factory walkthroughs, or entering early accelerators.</li>
+    <li><strong>Job 3 — Build the VC Dossier (Who are they, is it real, how do I reach them?):</strong> Only for the top 1–3 promoted startups each day, separate what they <em>claim</em> from what is <em>verified</em>, check portfolio conflicts, write 2 sharp technical questions, and find the warmest contact path.</li>
+    <li><strong>Job 4 — Ongoing Tracking (What changed after we noticed them?):</strong> Most early startups get zero press for 9–12 months between rounds. The system polls their own websites and hiring pages directly to catch silent pivots, hiring surges, or 12-month stalls.</li>
+  </ol>
+
+  <!-- SECTION 2 -->
+  <h2><span class="step-tag">Part 2 · Step 1 (Inputs)</span>Two Separate Clocks &amp; Six Equal Sectors</h2>
+  <p>All collection is deterministic Python (zero external pip dependencies) writing raw, URL-stamped JSON files into <code>staging/</code>.</p>
+
+  <h3>Clock A — Wide Ecosystem Radar (Runs Daily for Jobs 1 &amp; 2)</h3>
+  <ul>
+    <li><strong>Pillar 1 — Enterprise AI, Databases &amp; Cyber (50% protected quota):</strong>
+      <ul>
+        <li><strong>Desk A (Models &amp; Training Data):</strong> Hugging Face trending weights (tracked separately from papers), arXiv, technical forums (<code>r/LocalLLaMA</code>), and RL-data company hiring demand.</li>
+        <li><strong>Desk B (Databases, Kernels &amp; Compute):</strong> Hacker News technical threads, <code>GPU MODE</code> lectures, young GitHub repositories under 6 months old sorted by <strong>stars per week</strong> (not old total stars), and YC Bookface database/compiler queries.</li>
+        <li><strong>Desk C (Enterprise Agents, DevTools &amp; Cyber):</strong> Internal Bookface &amp; Launch YC, Product Hunt, security research (<code>arXiv cs.CR</code>, <code>r/netsec</code>), and trade press RSS (TechCrunch, Entrackr, Inc42).</li>
+      </ul>
+    </li>
+    <li><strong>Pillar 2 — Physical Deep Tech, Defense, Space &amp; Industrials (50% protected quota):</strong>
+      <ul>
+        <li><strong>Desk D (Defense &amp; Battlefield Autonomy):</strong> Breaking Defense, DefenseScoop, Ukraine/West Asia teardowns, India iDEX / US Pentagon grant signals, and YC defense batches.</li>
+        <li><strong>Desk E (Space, Aero &amp; New Materials):</strong> SpaceNews, <code>@RuntimeBRT</code> YouTube channel, IN-SPACe / campus spinouts, and semiconductor/cooling hardware coverage.</li>
+        <li><strong>Desk F (Robotics, Industrials &amp; Motors):</strong> <code>Circuit Digest</code> factory walkthroughs, <code>@RuntimeBRT</code>, The Robot Report, non-Chinese actuator/motor startups, and conference exhibitor lists (IMTEX, electronica India).</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>Clock B — Per-Company Watchdog (Runs Weekly for Job 4)</h3>
+  <ul>
+    <li><strong>What it checks:</strong> Live HTTP snapshots of every tracked startup's homepage title, main heading, careers/hiring links, and compliance/customer badges (stored in <code>graph/snapshots/</code>).</li>
+    <li><strong>Why it matters:</strong> If a startup changes its homepage positioning (pivot) or suddenly adds a hiring page (commercial traction), the Watchdog flags a delta event automatically—even if zero journalists write about it.</li>
+  </ul>
+
+  <!-- SECTION 3 -->
+  <h2><span class="step-tag">Part 3 · Step 2 (Memory)</span>Two Linked Persistent Stores &amp; the 3-Tier Funnel</h2>
+  <p>Instead of throwing away yesterday's summary, every run updates two permanent files in <code>graph/</code>:</p>
+  <ul>
+    <li><strong>Memory 1 — Living Thesis Ledger (<code>graph/theses.json</code>):</strong> Tracks active frontier problems across all 6 sectors as objects with a lifecycle (<code>Frontier → Early Builders → Budget Unlocked → Crowded → Dead</code>). Dead hype is kept on record so the system recognizes recycled pitches immediately.</li>
+    <li><strong>Memory 2 — Entity Knowledge Graph (<code>graph/nodes.json</code> &amp; <code>edges.json</code>):</strong> Connects startups, founders, grants, accelerators, and sectors, keeping an append-only timeline per company.</li>
+  </ul>
+
+  <h3>The 3-Tier Funnel (Why You Never Read 50 Noisy Cards)</h3>
+  <ul>
+    <li><strong>Tier 3 — Silent Graph Memory:</strong> Startups with only one early signal. Stored quietly in <code>graph/</code> waiting for a second signal; never clutters your daily sheet.</li>
+    <li><strong>Tier 2 — Radar &amp; Movement:</strong> Notable new non-YC discoveries (like Coimbatore's <code>Goat Robotics</code> from a factory video) or tracked startups showing fresh movement. Shown as 2-line bullets.</li>
+    <li><strong>Tier 1 — Outreach Today (Hard Cap: 1 to 3 Startups Max):</strong> Only companies with stacked independent signals, real frontier problem fit, early-stage timing, and zero portfolio conflict earn a full Scout Card.</li>
+    <li><strong>Conflict Flagged (Automatic Demotion):</strong> Any startup overlapping your configured fund portfolio in <code>config/thesis.json</code> (or your private <code>config/local.json</code>) is automatically blocked from Section 1 while kept visible in the graph.</li>
+  </ul>
+
+  <!-- SECTION 4 -->
+  <h2><span class="step-tag">Part 4 · Step 3 (Agent Team)</span>The 7-Seat Virtual VC Firm</h2>
+  <p>After Python finishes collecting raw data, isolated AI agents execute five clean handoffs defined in <code>skills/</code>:</p>
+  <ol>
+    <li><strong>Seat 1 — Graph Librarian (<code>01-librarian-triage.md</code>):</strong> Resolves duplicate company names across feeds, extracts new startups from articles/videos, and applies the 3-tier funnel.</li>
+    <li><strong>Seat 2 — Six Specialist Sector Desks (<code>02-sector-desks.md</code>):</strong> Three Enterprise desks and three Physical Deep-Tech desks analyze their domain in isolated scratch folders, update <code>theses.json</code>, kill thin wrappers or kit assemblers, and nominate top candidates under a protected 50/50 quota.</li>
+    <li><strong>Seat 3 — Skeptical Deal Principal (<code>03-deal-principal.md</code>):</strong> Runs <strong>only</strong> on the 1–3 startups promoted to Tier 1 today. Separates claimed vs. verified traction, writes 2 sharp builder diligence questions, and identifies verified contact + warmest intro paths.</li>
+    <li><strong>Seat 4 — Managing Editor (<code>04-managing-editor.md</code>):</strong> Writes one calm, linear <strong>Everyday Action Sheet</strong> following three rules: teach first in plain English, explain every technical term, and never pad minor updates into bloated templates.</li>
+  </ol>
+
+  <!-- SECTION 5 -->
+  <h2><span class="step-tag">Part 5 · Step 4 (Verification)</span>The Two-Stage Blind Adversarial Verifier</h2>
+  <p>A verifier that always says <code>PASS</code> is a rubber stamp. Deal Radar enforces two independent verification gates:</p>
+  <ul>
+    <li><strong>Stage 1 — Deterministic Python Guard (<code>scripts/verify_run.py</code>):</strong> Hard-checks 100% URL provenance, zero duplicate entities, Tier-1 hard cap (1–3), 50/50 pillar presence, and zero portfolio conflicts leaking into Tier 1.</li>
+    <li><strong>Stage 2 — Isolated Blind Adversarial Auditor (<code>skills/05-blind-verifier.md</code>):</strong> Runs in a fresh, isolated context seeing <strong>only</strong> the drafted Daily Sheet, raw <code>staging/*.json</code> files, and <code>config/thesis.json</code>—never the writer's reasoning. It attacks every line on four tests: source/traction accuracy, wrapper/Chinese-kit smell test, portfolio conflicts, and plain-English jargon.</li>
+  </ul>
+
+  <div class="callout green">
+    <div class="callout-title">Real Proof From Our Dec 25 Baseline Run (Recorded in state/runs.json)</div>
+    <p style="margin-bottom:0;">On Pass 1, the Blind Verifier stamped <strong>FLAG</strong> and caught 6 real defects—including the Watchdog polling empty <code>byteask.com</code> instead of <code>byteask.ai/</code>, a conflated DefenseScoop link, a Dec 22 vs. Dec 24 arXiv date slip, an overstated founder bio, and 15 unexplained acronyms. On Pass 2 it stamped <strong>FLAG</strong> again for 2 micro-slips (a Twilio title detail and unsourced pilot regions). Only after every single defect was fixed did Pass 3 earn a clean <strong>PASS</strong>.</p>
+  </div>
+
+  <!-- SECTION 6 -->
+  <h2><span class="step-tag">Part 6 · Step 5 &amp; Agent Onboarding</span>What You Read Daily &amp; How Any New Agent Runs This Repo</h2>
+  <ul>
+    <li><strong>Everyday Action Sheet (<code>briefs/YYYY-MM-DD-daily-sheet.html</code>):</strong> One single-column morning read with three sections: (1) <strong>Outreach Today</strong> (1–3 full Scout Cards), (2) <strong>Tracked Company Movement &amp; Conflicts</strong>, and (3) <strong>50/50 Frontier &amp; Thesis Pulse</strong>.</li>
+    <li><strong>Interactive Explorer (<code>viewer.html</code>):</strong> Opens directly to the Everyday Action Sheet, with tabs for the Thesis Ledger, Searchable Startup Dossiers, Watchdog Snapshots, and Cytoscape.js Knowledge Graph.</li>
+    <li><strong>Onboarding Order for Any New Coding Agent:</strong> Read <code>CLAUDE.md</code> → <code>ARCHITECTURE.md</code> → <code>config/thesis.json</code> → <code>config/sources.json</code> → <code>skills/00-orchestrator.md</code>.</li>
+    <li><strong>Run Commands:</strong> Execute <code>./runners/run_daily_harness.sh --agent collect-only</code> for deterministic data refresh, or <code>--agent claude</code> / <code>--agent codex</code> for the full autonomous 7-seat + blind-verifier run.</li>
+  </ul>
+
+  <footer>
+    Deal Radar v2.0 · High-Level Design Reference · Open-Source Agentic Sourcing Harness (Bring Your Own Bookface &amp; Agent Subscription)
+  </footer>
+
+</main>
+</body>
+</html>

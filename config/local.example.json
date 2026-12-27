@@ -1,0 +1,16 @@
+{
+  "_comment": "Copy this file to config/local.json (gitignored) to customize your own fund's portfolio conflict list and personal warm-intro network anchors.",
+  "portfolio_conflicts": [
+    {
+      "portfolio_company": "Your Portfolio Co A",
+      "sector": "Describe sector to flag overlaps",
+      "conflict_keywords": ["keyword one", "keyword two"]
+    }
+  ],
+  "warm_network_anchors": [
+    "Your University Alumni Network",
+    "Your Accelerator / Founder Community",
+    "Your Past Operating Companies",
+    "Your Local Hardware / AI Builder Community"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "verified_at": "2026-12-27T06:09:24.469803+00:00",
+  "run_date": "2026-12-27",
+  "verdict": "PASS",
+  "stage1_python_guard": "PASS",
+  "stage2_blind_agent_audit": "PENDING",
+  "hard_failures": [],
+  "warnings": [],
+  "checks": [
+    {
+      "id": "CHK-01",
+      "name": "Primary-Source Provenance",
+      "status": "PASS",
+      "detail": "14/14 startups carry verified primary URLs."
+    },
+    {
+      "id": "CHK-02",
+      "name": "Portfolio Conflict Hygiene",
+      "status": "PASS",
+      "detail": "0 conflicts in Tier 1; 3 overlaps caught & demoted (GalaxEye Space \u2194 Example: Hyperspectral EO Satellite Bet, ChemPilot.ai \u2194 Example: AI Materials Discovery Bet, EtherealX \u2194 Example: Aerospace Propulsion Bet)."
+    },
+    {
+      "id": "CHK-03",
+      "name": "Tier-1 Cap (1\u20133) & 50/50 Pillar Balance",
+      "status": "PASS",
+      "detail": "Tier 1 count = 3 (cap 3); pillars represented = ['enterprise', 'physical'] (Stacktrace, ByteAsk, Degla Inc)."
+    },
+    {
+      "id": "CHK-04",
+      "name": "Canonical Entity Deduplication",
+      "status": "PASS",
+      "detail": "Zero duplicate normalized startup entities across Clock A & Clock B."
+    },
+    {
+      "id": "CHK-05",
+      "name": "Dual-Clock Live Collector Health",
+      "status": "PASS",
+      "detail": "YC(BYO)=0, PublicGrants=13, GH(<6mo)=25, HN=11, HF=12, arXiv=16, YouTube=16, RSS=58, WatchdogHTTP200=16."
+    }
+  ],
+  "summary_counts": {
+    "total_nodes": 41,
+    "total_edges": 35,
+    "companies": 14,
+    "tier1_outreach": 3,
+    "tier2_radar": 1,
+    "tier3_silent": 7,
+    "conflict_flagged": 3,
+    "enterprise_companies": 3,
+    "physical_companies": 11,
+    "founders": 5,
+    "grants": 13
+  }
+}

@@ -1,0 +1,1204 @@
+[
+  {
+    "id": "co-stacktrace",
+    "norm_key": "stacktrace",
+    "type": "company",
+    "label": "Stacktrace",
+    "name": "Stacktrace",
+    "pillar": "enterprise",
+    "sector_id": "ent-agents-cyber",
+    "sector_name": "Enterprise Agents, DevTools & Cyber Governance",
+    "stage": "Accelerator",
+    "tier": "Tier 1: Outreach Today",
+    "one_liner": "Real-time steering, action inspection, and policy guardrails for autonomous AI coding and enterprise agents.",
+    "summary": "Real-time steering, action inspection, and policy guardrails for autonomous AI coding and enterprise agents.",
+    "plain_problem": "Enterprises are deploying autonomous AI agents that call internal software, edit code, and move money unsupervised\u2014without a real-time brake pedal if an agent hallucinates or gets hijacked. Stacktrace builds a live control layer for steering and guardrailing AI agents.",
+    "claimed_vs_verified": "Claims real-time steering and guardrails for coding and enterprise agents. Verified via public Watchdog HTTP 200 check on https://stacktrace.ai. Revenue and customer counts require direct founder diligence.",
+    "website": "https://stacktrace.ai",
+    "location": "",
+    "batch": "",
+    "founders": [
+      {
+        "name": "Stacktrace Founding Team",
+        "url": "https://stacktrace.ai"
+      }
+    ],
+    "pedigree_tags": [
+      "Enterprise Infra & Security"
+    ],
+    "signal_types": [
+      "accelerator_batch",
+      "pedigree_founder",
+      "frontier_convergence"
+    ],
+    "signals": [
+      {
+        "type": "accelerator_batch",
+        "detail": "Public Launch \u2014 Real-Time Control & Guardrails for AI Agents",
+        "url": "https://stacktrace.ai",
+        "desk": "Clock A \u00b7 Public Registry"
+      },
+      {
+        "type": "pedigree_founder",
+        "detail": "Pedigree: Enterprise Infra & Security",
+        "url": "https://stacktrace.ai",
+        "desk": "Clock A \u00b7 Public Bios"
+      },
+      {
+        "type": "frontier_convergence",
+        "detail": "Matched active Frontier Thesis shift (Seat 2 Desk Nomination)",
+        "url": "https://stacktrace.ai",
+        "desk": "Seat 2 \u00b7 Thesis Convergence"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Public Launch \u2014 Real-Time Control & Guardrails for AI Agents",
+        "url": "https://stacktrace.ai",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Registry] Public Launch \u2014 Real-Time Control & Guardrails for AI Agents",
+        "url": "https://stacktrace.ai"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Bios] Pedigree: Enterprise Infra & Security",
+        "url": "https://stacktrace.ai"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Clock B Watchdog] NO_CHANGE: Homepage messaging and hiring surface unchanged since last snapshot.",
+        "url": "https://www.stacktrace.ai"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Seat 2 \u00b7 Thesis Convergence] Matched active Frontier Thesis shift (Seat 2 Desk Nomination)",
+        "url": "https://stacktrace.ai"
+      }
+    ],
+    "corridor_fit": true,
+    "portfolio_gap_fit": true,
+    "conflict_with": null,
+    "bull_case": "Hits the Dec 2026\u20132027 Agent Governance & Cyber inflection (Cloudflare 3,000% AI cyber jump + MeitY proposed agent rules).",
+    "what_could_break": "Frontier labs and cloud gateways may bundle basic guardrails natively. Diligence: latency overhead on multi-step loops and standalone CISO budget pull.",
+    "contact": "Public Website: https://stacktrace.ai (connect local yc CLI for direct founder routing)",
+    "warm_path": "Matched locally via config/local.json warm_network_anchors",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "watchdog_status": "NO_CHANGE",
+    "watchdog_note": "Homepage messaging and hiring surface unchanged since last snapshot.",
+    "watchdog_title": "Stacktrace AI: Real-time steering and guardrails for AI agents",
+    "desk": "Desk C",
+    "signal_score": 93,
+    "signal_count": 3
+  },
+  {
+    "id": "co-byteask",
+    "norm_key": "byteask",
+    "type": "company",
+    "label": "ByteAsk",
+    "name": "ByteAsk",
+    "pillar": "enterprise",
+    "sector_id": "ent-db-compute",
+    "sector_name": "Databases, Storage, Kernels & Compute Infra",
+    "stage": "Accelerator",
+    "tier": "Tier 1: Outreach Today",
+    "one_liner": "AI coding agent and software factory for high-performance C, C++, and CUDA that compiles, debugs, and verifies its own work.",
+    "summary": "AI coding agent and software factory for high-performance C, C++, and CUDA that compiles, debugs, and verifies its own work.",
+    "plain_problem": "General AI coding tools handle web apps well but break on low-level C, C++, and CUDA (NVIDIA's graphics-chip programming language) used in chips, inference engines, and trading systems. ByteAsk builds an AI coding agent for C and C++ that compiles, debugs, and verifies its own work.",
+    "claimed_vs_verified": "Self-claims real toolchain build/debug verification on low-level systems code. Verified via public Watchdog HTTP 200 check on https://byteask.ai/. Benchmarks and paying customers require founder call verification.",
+    "website": "https://byteask.ai/",
+    "location": "",
+    "batch": "",
+    "founders": [
+      {
+        "name": "ByteAsk Founding Team",
+        "url": "https://byteask.ai/"
+      }
+    ],
+    "pedigree_tags": [
+      "Low-Level Systems & Compilers"
+    ],
+    "signal_types": [
+      "accelerator_batch",
+      "pedigree_founder",
+      "frontier_convergence"
+    ],
+    "signals": [
+      {
+        "type": "accelerator_batch",
+        "detail": "Public Launch \u2014 AI Coding Agent for C, C++ & CUDA Verification",
+        "url": "https://byteask.ai/",
+        "desk": "Clock A \u00b7 Public Registry"
+      },
+      {
+        "type": "pedigree_founder",
+        "detail": "Pedigree: Low-Level Systems & Compilers",
+        "url": "https://byteask.ai/",
+        "desk": "Clock A \u00b7 Public Bios"
+      },
+      {
+        "type": "frontier_convergence",
+        "detail": "Matched active Frontier Thesis shift (Seat 2 Desk Nomination)",
+        "url": "https://byteask.ai/",
+        "desk": "Seat 2 \u00b7 Thesis Convergence"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Public Launch \u2014 AI Coding Agent for C, C++ & CUDA Verification",
+        "url": "https://byteask.ai/",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Registry] Public Launch \u2014 AI Coding Agent for C, C++ & CUDA Verification",
+        "url": "https://byteask.ai/"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Bios] Pedigree: Low-Level Systems & Compilers",
+        "url": "https://byteask.ai/"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Clock B Watchdog] SURFACE_DELTA_DETECTED: Messaging/heading changed ('' -> 'ByteAsk. The AI coding agent for C and C++ that verifies its own work'); Careers/hiring link newly appeared; Commercial/compliance badge (SOC2/NDAA/customers) newly appeared",
+        "url": "https://byteask.ai/"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Seat 2 \u00b7 Thesis Convergence] Matched active Frontier Thesis shift (Seat 2 Desk Nomination)",
+        "url": "https://byteask.ai/"
+      }
+    ],
+    "corridor_fit": true,
+    "portfolio_gap_fit": true,
+    "conflict_with": null,
+    "bull_case": "Aligned with the compiler/PTX formal-verification frontier seen on GPU MODE; deep toolchain moat rather than a thin prompt wrapper.",
+    "what_could_break": "Rapid quarterly improvements in frontier coding models. Diligence: exact C++/CUDA failure modes solved only by ByteAsk's toolchain loop.",
+    "contact": "Public Website: https://byteask.ai/ (connect local yc CLI for direct founder routing)",
+    "warm_path": "Matched locally via config/local.json warm_network_anchors",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "watchdog_status": "SURFACE_DELTA_DETECTED",
+    "watchdog_note": "Messaging/heading changed ('' -> 'ByteAsk. The AI coding agent for C and C++ that verifies its own work'); Careers/hiring link newly appeared; Commercial/compliance badge (SOC2/NDAA/customers) newly appeared",
+    "watchdog_title": "ByteAsk. The AI coding agent for C and C++ that verifies its own work",
+    "desk": "Desk B",
+    "signal_score": 93,
+    "signal_count": 3
+  },
+  {
+    "id": "co-degla",
+    "norm_key": "degla",
+    "type": "company",
+    "label": "Degla Inc",
+    "name": "Degla Inc",
+    "pillar": "physical",
+    "sector_id": "phy-defense-ew",
+    "sector_name": "Defense, EW & Battlefield Autonomy",
+    "stage": "Accelerator",
+    "tier": "Tier 1: Outreach Today",
+    "one_liner": "Onboard vision-language autonomy software running locally on NVIDIA Jetson so drones understand spoken instructions and compl",
+    "summary": "Onboard vision-language autonomy software running locally on NVIDIA Jetson so drones understand spoken instructions and complete missions offline without cloud inference.",
+    "plain_problem": "Most drones lose control the moment GPS, radio, or satellite links are jammed or throttled. Degla runs a local vision-language AI model directly on an NVIDIA Jetson chip onboard the drone so an operator states a mission goal and the aircraft executes completely offline.",
+    "claimed_vs_verified": "Verified via public Launch YC post (ycombinator.com/launches/XEX-degla-your-intent-onboard-autonomous-execution) and live Watchdog HTTP 200 check on https://degla.ai. Paid military/enterprise contracts vs. unpaid trials require direct founder verification.",
+    "website": "https://degla.ai",
+    "location": "",
+    "batch": "",
+    "founders": [
+      {
+        "name": "Pratik Phadte",
+        "url": "https://github.com/pratikPhadte"
+      },
+      {
+        "name": "Aziz Hanafi",
+        "url": "https://degla.ai"
+      }
+    ],
+    "pedigree_tags": [
+      "Embedded Systems",
+      "InstaDeep",
+      "MIT",
+      "University of Twente"
+    ],
+    "signal_types": [
+      "grant_or_gov_contract",
+      "pedigree_founder",
+      "frontier_convergence"
+    ],
+    "signals": [
+      {
+        "type": "grant_or_gov_contract",
+        "detail": "Launch YC \u2014 Onboard Offline NVIDIA Jetson Autonomy Software",
+        "url": "https://www.ycombinator.com/launches/XEX-degla-your-intent-onboard-autonomous-execution",
+        "desk": "Clock A \u00b7 Public Registry"
+      },
+      {
+        "type": "pedigree_founder",
+        "detail": "Pedigree: University of Twente, Embedded Systems",
+        "url": "https://github.com/pratikPhadte",
+        "desk": "Clock A \u00b7 Public Bios"
+      },
+      {
+        "type": "pedigree_founder",
+        "detail": "Pedigree: MIT, InstaDeep",
+        "url": "https://degla.ai",
+        "desk": "Clock A \u00b7 Public Bios"
+      },
+      {
+        "type": "frontier_convergence",
+        "detail": "Matched active Frontier Thesis shift (Seat 2 Desk Nomination)",
+        "url": "https://www.ycombinator.com/launches/XEX-degla-your-intent-onboard-autonomous-execution",
+        "desk": "Seat 2 \u00b7 Thesis Convergence"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Launch YC \u2014 Onboard Offline NVIDIA Jetson Autonomy Software",
+        "url": "https://www.ycombinator.com/launches/XEX-degla-your-intent-onboard-autonomous-execution",
+        "desk": "Clock A \u00b7 Public Registry"
+      },
+      {
+        "label": "Pedigree: University of Twente, Embedded Systems",
+        "url": "https://github.com/pratikPhadte",
+        "desk": "Clock A \u00b7 Public Bios"
+      },
+      {
+        "label": "Pedigree: MIT, InstaDeep",
+        "url": "https://degla.ai",
+        "desk": "Clock A \u00b7 Public Bios"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Registry] Launch YC \u2014 Onboard Offline NVIDIA Jetson Autonomy Software",
+        "url": "https://www.ycombinator.com/launches/XEX-degla-your-intent-onboard-autonomous-execution"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Bios] Pedigree: University of Twente, Embedded Systems",
+        "url": "https://github.com/pratikPhadte"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Bios] Pedigree: MIT, InstaDeep",
+        "url": "https://degla.ai"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Clock B Watchdog] NO_CHANGE: Homepage messaging and hiring surface unchanged since last snapshot.",
+        "url": "https://degla.ai"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Seat 2 \u00b7 Thesis Convergence] Matched active Frontier Thesis shift (Seat 2 Desk Nomination)",
+        "url": "https://www.ycombinator.com/launches/XEX-degla-your-intent-onboard-autonomous-execution"
+      }
+    ],
+    "corridor_fit": true,
+    "portfolio_gap_fit": true,
+    "conflict_with": null,
+    "bull_case": "Hardware-agnostic onboard autonomy software layer validated by growing comms-denied defense and public-safety demand.",
+    "what_could_break": "Vision-language latency vs. 30Hz flight control on Jetson; small-target outdoor false alarms; non-Chinese hardware BOM compliance.",
+    "contact": "Public Launch YC channels: ceo@degla.ai \u00b7 sales@degla.ai \u00b7 https://degla.ai",
+    "warm_path": "Matched locally via config/local.json warm_network_anchors",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "watchdog_status": "NO_CHANGE",
+    "watchdog_note": "Homepage messaging and hiring surface unchanged since last snapshot.",
+    "watchdog_title": "Degla AI \u00b7 One instruction. A mission in motion.",
+    "desk": "Desk D",
+    "signal_score": 93,
+    "signal_count": 3
+  },
+  {
+    "id": "co-ardent",
+    "norm_key": "ardent",
+    "type": "company",
+    "label": "Ardent",
+    "name": "Ardent",
+    "pillar": "enterprise",
+    "sector_id": "ent-db-compute",
+    "sector_name": "Databases, Storage, Kernels & Compute Infra",
+    "stage": "Accelerator",
+    "tier": "Tier 2: Radar & Movement",
+    "one_liner": "Instant isolated database sandboxes engineered for autonomous AI agents running parallel code and workflow tests.",
+    "summary": "Instant isolated database sandboxes engineered for autonomous AI agents running parallel code and workflow tests.",
+    "plain_problem": "When autonomous agents run parallel tests, cloning production databases is slow and risky. Ardent builds instant database sandboxes for AI agents.",
+    "claimed_vs_verified": "Verified via public site https://tryardent.com. Tracking in Tier 2 pending second external traction signal.",
+    "website": "https://tryardent.com",
+    "location": "",
+    "batch": "",
+    "founders": [],
+    "pedigree_tags": [],
+    "signal_types": [
+      "accelerator_batch"
+    ],
+    "signals": [
+      {
+        "type": "accelerator_batch",
+        "detail": "Public Launch \u2014 Database Sandboxes for AI Agents",
+        "url": "https://tryardent.com",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Public Launch \u2014 Database Sandboxes for AI Agents",
+        "url": "https://tryardent.com",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Registry] Public Launch \u2014 Database Sandboxes for AI Agents",
+        "url": "https://tryardent.com"
+      }
+    ],
+    "corridor_fit": true,
+    "portfolio_gap_fit": true,
+    "conflict_with": null,
+    "bull_case": "Directly targets the emerging database-sandbox layer for autonomous coding and ops agents.",
+    "what_could_break": "Serverless Postgres incumbents already offer rapid branching.",
+    "contact": "Public Website: https://tryardent.com",
+    "warm_path": "Matched locally via config/local.json warm_network_anchors",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "desk": "Desk B",
+    "signal_score": 49,
+    "signal_count": 1
+  },
+  {
+    "id": "co-surtrdefense",
+    "norm_key": "surtrdefense",
+    "type": "company",
+    "label": "Surtr Defense Systems",
+    "name": "Surtr Defense Systems",
+    "pillar": "physical",
+    "sector_id": "phy-defense-ew",
+    "sector_name": "Defense, EW & Battlefield Autonomy",
+    "stage": "Seed",
+    "tier": "Tier 3: Silent Memory",
+    "one_liner": "Hardware-agnostic operating system fusing radars, cameras, and RF sensors into one counter-drone air-defence picture.",
+    "summary": "Hardware-agnostic operating system fusing radars, cameras, and RF sensors into one counter-drone air-defence picture.",
+    "plain_problem": "",
+    "claimed_vs_verified": "",
+    "website": "https://surtrdefense.com",
+    "location": "",
+    "batch": "",
+    "founders": [],
+    "pedigree_tags": [],
+    "signal_types": [
+      "early_coverage"
+    ],
+    "signals": [
+      {
+        "type": "early_coverage",
+        "detail": "Hardware-Agnostic Counter-UAS Operating System",
+        "url": "https://surtrdefense.com",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hardware-Agnostic Counter-UAS Operating System",
+        "url": "https://surtrdefense.com",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Registry] Hardware-Agnostic Counter-UAS Operating System",
+        "url": "https://surtrdefense.com"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Clock B Watchdog] NO_CHANGE: Homepage messaging and hiring surface unchanged since last snapshot.",
+        "url": "https://surtrdefense.com"
+      }
+    ],
+    "corridor_fit": true,
+    "portfolio_gap_fit": true,
+    "conflict_with": null,
+    "bull_case": "Software-first sensor fusion layer avoids commoditized airframe manufacturing.",
+    "what_could_break": "Competing with entrenched defence primes on classified radar API integrations.",
+    "contact": "",
+    "warm_path": "",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "watchdog_status": "NO_CHANGE",
+    "watchdog_note": "Homepage messaging and hiring surface unchanged since last snapshot.",
+    "watchdog_title": "Surtr Defense | The hardware-agnostic operating system for air defense",
+    "desk": "Desk D",
+    "signal_score": 49,
+    "signal_count": 1
+  },
+  {
+    "id": "co-constelli",
+    "norm_key": "constelli",
+    "type": "company",
+    "label": "Constelli",
+    "name": "Constelli",
+    "pillar": "physical",
+    "sector_id": "phy-defense-ew",
+    "sector_name": "Defense, EW & Battlefield Autonomy",
+    "stage": "Seed",
+    "tier": "Tier 3: Silent Memory",
+    "one_liner": "Hyderabad deep-tech company building radar simulators, EW signal processing, and RF testing software for defence primes.",
+    "summary": "Hyderabad deep-tech company building radar simulators, EW signal processing, and RF testing software for defence primes.",
+    "plain_problem": "",
+    "claimed_vs_verified": "",
+    "website": "https://constelli.com",
+    "location": "",
+    "batch": "",
+    "founders": [],
+    "pedigree_tags": [],
+    "signal_types": [
+      "grant_or_gov_contract"
+    ],
+    "signals": [
+      {
+        "type": "grant_or_gov_contract",
+        "detail": "India iDEX \u2014 Radar & Electronic Warfare Signal Processing",
+        "url": "https://constelli.com",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "sources": [
+      {
+        "label": "India iDEX \u2014 Radar & Electronic Warfare Signal Processing",
+        "url": "https://constelli.com",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Registry] India iDEX \u2014 Radar & Electronic Warfare Signal Processing",
+        "url": "https://constelli.com"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Clock B Watchdog] NO_CHANGE: Homepage messaging and hiring surface unchanged since last snapshot.",
+        "url": "https://constelli.com"
+      }
+    ],
+    "corridor_fit": true,
+    "portfolio_gap_fit": true,
+    "conflict_with": null,
+    "bull_case": "High-margin DSP software IP inside the electronic warfare stack.",
+    "what_could_break": "Long defence prime integration cycles.",
+    "contact": "",
+    "warm_path": "",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "watchdog_status": "NO_CHANGE",
+    "watchdog_note": "Homepage messaging and hiring surface unchanged since last snapshot.",
+    "watchdog_title": "Constelli - A Signal Processing Company in Defense and Aerospace",
+    "desk": "Desk D",
+    "signal_score": 49,
+    "signal_count": 1
+  },
+  {
+    "id": "co-astrome",
+    "norm_key": "astrome",
+    "type": "company",
+    "label": "Astrome Technologies",
+    "name": "Astrome Technologies",
+    "pillar": "physical",
+    "sector_id": "phy-defense-ew",
+    "sector_name": "Defense, EW & Battlefield Autonomy",
+    "stage": "Series A+",
+    "tier": "Tier 3: Silent Memory",
+    "one_liner": "IISc Bengaluru deep-tech spinout building patented millimeter-wave wireless backhaul and jam-resistant defence communication ",
+    "summary": "IISc Bengaluru deep-tech spinout building patented millimeter-wave wireless backhaul and jam-resistant defence communication radios.",
+    "plain_problem": "",
+    "claimed_vs_verified": "",
+    "website": "https://astrome.co",
+    "location": "",
+    "batch": "",
+    "founders": [],
+    "pedigree_tags": [],
+    "signal_types": [
+      "grant_or_gov_contract"
+    ],
+    "signals": [
+      {
+        "type": "grant_or_gov_contract",
+        "detail": "IISc Bengaluru Spinout + iDEX \u2014 Jam-Proof Millimeter-Wave Comms",
+        "url": "https://astrome.co",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "sources": [
+      {
+        "label": "IISc Bengaluru Spinout + iDEX \u2014 Jam-Proof Millimeter-Wave Comms",
+        "url": "https://astrome.co",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Registry] IISc Bengaluru Spinout + iDEX \u2014 Jam-Proof Millimeter-Wave Comms",
+        "url": "https://astrome.co"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Clock B Watchdog] NO_CHANGE: Homepage messaging and hiring surface unchanged since last snapshot.",
+        "url": "https://astrome.co"
+      }
+    ],
+    "corridor_fit": true,
+    "portfolio_gap_fit": true,
+    "conflict_with": null,
+    "bull_case": "Deep patented RF/antenna IP validated by Indian Army & Navy iDEX programs.",
+    "what_could_break": "Hardware manufacturing scale-up and government working-capital cycles.",
+    "contact": "",
+    "warm_path": "",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "watchdog_status": "NO_CHANGE",
+    "watchdog_note": "Homepage messaging and hiring surface unchanged since last snapshot.",
+    "watchdog_title": "Astrome &ndash; CONNECTING EARTH AND SPACE for INFINITE POSSIBILITIES.",
+    "desk": "Desk D",
+    "signal_score": 49,
+    "signal_count": 1
+  },
+  {
+    "id": "co-eyerov",
+    "norm_key": "eyerov",
+    "type": "company",
+    "label": "EyeROV",
+    "name": "EyeROV",
+    "pillar": "physical",
+    "sector_id": "phy-defense-ew",
+    "sector_name": "Defense, EW & Battlefield Autonomy",
+    "stage": "Pre-Seed",
+    "tier": "Tier 3: Silent Memory",
+    "one_liner": "Underwater remotely operated vehicles and marine drones for dam/port inspection and naval mine countermeasures.",
+    "summary": "Underwater remotely operated vehicles and marine drones for dam/port inspection and naval mine countermeasures.",
+    "plain_problem": "",
+    "claimed_vs_verified": "",
+    "website": "https://eyerov.com",
+    "location": "",
+    "batch": "",
+    "founders": [],
+    "pedigree_tags": [],
+    "signal_types": [
+      "grant_or_gov_contract"
+    ],
+    "signals": [
+      {
+        "type": "grant_or_gov_contract",
+        "detail": "iDEX Naval Grant \u2014 Autonomous Underwater ROVs",
+        "url": "https://eyerov.com",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "sources": [
+      {
+        "label": "iDEX Naval Grant \u2014 Autonomous Underwater ROVs",
+        "url": "https://eyerov.com",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Registry] iDEX Naval Grant \u2014 Autonomous Underwater ROVs",
+        "url": "https://eyerov.com"
+      }
+    ],
+    "corridor_fit": true,
+    "portfolio_gap_fit": true,
+    "conflict_with": null,
+    "bull_case": "Dual-use infrastructure inspection revenue cushions slow naval procurement.",
+    "what_could_break": "Transitioning from tethered ROVs to fully autonomous UUVs.",
+    "contact": "",
+    "warm_path": "",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "desk": "Desk D",
+    "signal_score": 49,
+    "signal_count": 1
+  },
+  {
+    "id": "co-goatrobotics",
+    "norm_key": "goatrobotics",
+    "type": "company",
+    "label": "Goat Robotics",
+    "name": "Goat Robotics",
+    "pillar": "physical",
+    "sector_id": "phy-robotics-industrials",
+    "sector_name": "Robotics, Industrial Machinery, Motors & Hardware",
+    "stage": "Seed",
+    "tier": "Tier 3: Silent Memory",
+    "one_liner": "Indian robotics factory featured in Circuit Digest's Dec 24, 2026 walkthrough video: 'We Visited a Robotics Factory in Coimba",
+    "summary": "Indian robotics factory featured in Circuit Digest's Dec 24, 2026 walkthrough video: 'We Visited a Robotics Factory in Coimbatore | Goat Robotics'.",
+    "plain_problem": "",
+    "claimed_vs_verified": "",
+    "website": "https://www.youtube.com/watch?v=jMgiJSzv0mM",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "batch": "",
+    "founders": [],
+    "pedigree_tags": [],
+    "signal_types": [
+      "builder_oss_velocity"
+    ],
+    "signals": [
+      {
+        "type": "builder_oss_velocity",
+        "detail": "Circuit Digest YouTube Factory Tour (Dec 24, 2026)",
+        "url": "https://www.youtube.com/watch?v=jMgiJSzv0mM",
+        "desk": "Clock A \u00b7 YouTube"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Circuit Digest YouTube Factory Tour (Dec 24, 2026)",
+        "url": "https://www.youtube.com/watch?v=jMgiJSzv0mM",
+        "desk": "Clock A \u00b7 YouTube"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 YouTube] Circuit Digest YouTube Factory Tour (Dec 24, 2026)",
+        "url": "https://www.youtube.com/watch?v=jMgiJSzv0mM"
+      }
+    ],
+    "corridor_fit": true,
+    "portfolio_gap_fit": true,
+    "conflict_with": null,
+    "bull_case": "Real physical robotics manufacturing emerging outside major SaaS hubs.",
+    "what_could_break": "Requires transcript/site review to verify product margins and fleet software moat.",
+    "contact": "",
+    "warm_path": "",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "desk": "Desk F",
+    "signal_score": 49,
+    "signal_count": 1
+  },
+  {
+    "id": "co-vernius",
+    "norm_key": "vernius",
+    "type": "company",
+    "label": "Vernius Systems",
+    "name": "Vernius Systems",
+    "pillar": "physical",
+    "sector_id": "phy-defense-ew",
+    "sector_name": "Defense, EW & Battlefield Autonomy",
+    "stage": "Accelerator",
+    "tier": "Tier 3: Silent Memory",
+    "one_liner": "Low-cost radar seekers turning commodity drones into autonomous counter-UAS interceptors.",
+    "summary": "Low-cost radar seekers turning commodity drones into autonomous counter-UAS interceptors.",
+    "plain_problem": "",
+    "claimed_vs_verified": "",
+    "website": "https://vernius.systems",
+    "location": "",
+    "batch": "",
+    "founders": [],
+    "pedigree_tags": [],
+    "signal_types": [
+      "early_coverage"
+    ],
+    "signals": [
+      {
+        "type": "early_coverage",
+        "detail": "Low-Cost Radar Seekers for Counter-UAS Interceptors",
+        "url": "https://vernius.systems",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Low-Cost Radar Seekers for Counter-UAS Interceptors",
+        "url": "https://vernius.systems",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Registry] Low-Cost Radar Seekers for Counter-UAS Interceptors",
+        "url": "https://vernius.systems"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Clock B Watchdog] NO_CHANGE: Homepage messaging and hiring surface unchanged since last snapshot.",
+        "url": "https://vernius.systems"
+      }
+    ],
+    "corridor_fit": false,
+    "portfolio_gap_fit": true,
+    "conflict_with": null,
+    "bull_case": "Addresses asymmetric air-defence cost math (cheap interceptors vs. low-cost enemy drones).",
+    "what_could_break": "Export/ITAR licensing and converting early interest into binding deliveries.",
+    "contact": "",
+    "warm_path": "",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "watchdog_status": "NO_CHANGE",
+    "watchdog_note": "Homepage messaging and hiring surface unchanged since last snapshot.",
+    "watchdog_title": "Vernius \u2014 Low-Cost Radar Seekers for C-UAS",
+    "desk": "Desk D",
+    "signal_score": 37,
+    "signal_count": 1
+  },
+  {
+    "id": "co-openactuation",
+    "norm_key": "openactuation",
+    "type": "company",
+    "label": "Open Actuation",
+    "name": "Open Actuation",
+    "pillar": "physical",
+    "sector_id": "phy-robotics-industrials",
+    "sector_name": "Robotics, Industrial Machinery, Motors & Hardware",
+    "stage": "Accelerator",
+    "tier": "Tier 3: Silent Memory",
+    "one_liner": "Purpose-built, quick-turn robot actuators and drone motors engineered outside Chinese supply chains.",
+    "summary": "Purpose-built, quick-turn robot actuators and drone motors engineered outside Chinese supply chains.",
+    "plain_problem": "",
+    "claimed_vs_verified": "",
+    "website": "https://openactuation.com",
+    "location": "",
+    "batch": "",
+    "founders": [],
+    "pedigree_tags": [],
+    "signal_types": [
+      "early_coverage"
+    ],
+    "signals": [
+      {
+        "type": "early_coverage",
+        "detail": "Quick-Turn Non-Chinese Robot Actuators & Drone Motors",
+        "url": "https://openactuation.com",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Quick-Turn Non-Chinese Robot Actuators & Drone Motors",
+        "url": "https://openactuation.com",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Registry] Quick-Turn Non-Chinese Robot Actuators & Drone Motors",
+        "url": "https://openactuation.com"
+      }
+    ],
+    "corridor_fit": false,
+    "portfolio_gap_fit": true,
+    "conflict_with": null,
+    "bull_case": "Rides mandatory non-Chinese drone/robotics BOM rules across US and allied procurement.",
+    "what_could_break": "Gross-margin compression during hardware scale-up.",
+    "contact": "",
+    "warm_path": "",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "desk": "Desk F",
+    "signal_score": 37,
+    "signal_count": 1
+  },
+  {
+    "id": "co-galaxeye",
+    "norm_key": "galaxeye",
+    "type": "company",
+    "label": "GalaxEye Space",
+    "name": "GalaxEye Space",
+    "pillar": "physical",
+    "sector_id": "phy-space-materials",
+    "sector_name": "Space, Aero & Specialty/Chip Materials",
+    "stage": "Seed",
+    "tier": "Conflict Flagged",
+    "one_liner": "Synchronized SAR + multi-spectral optical Earth-imaging satellites (Mission Drishti) seeing through clouds and darkness.",
+    "summary": "Synchronized SAR + multi-spectral optical Earth-imaging satellites (Mission Drishti) seeing through clouds and darkness.",
+    "plain_problem": "",
+    "claimed_vs_verified": "",
+    "website": "https://galaxeye.space",
+    "location": "",
+    "batch": "",
+    "founders": [
+      {
+        "name": "Suyash Singh",
+        "url": "https://galaxeye.space"
+      }
+    ],
+    "pedigree_tags": [
+      "IIT Madras"
+    ],
+    "signal_types": [
+      "grant_or_gov_contract",
+      "pedigree_founder"
+    ],
+    "signals": [
+      {
+        "type": "grant_or_gov_contract",
+        "detail": "IIT Madras Spinout \u2014 Synchronized SAR + Optical Earth-Imaging Satellite",
+        "url": "https://galaxeye.space",
+        "desk": "Clock A \u00b7 Public Registry"
+      },
+      {
+        "type": "pedigree_founder",
+        "detail": "Pedigree: IIT Madras",
+        "url": "https://galaxeye.space",
+        "desk": "Clock A \u00b7 Public Bios"
+      }
+    ],
+    "sources": [
+      {
+        "label": "IIT Madras Spinout \u2014 Synchronized SAR + Optical Earth-Imaging Satellite",
+        "url": "https://galaxeye.space",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Registry] IIT Madras Spinout \u2014 Synchronized SAR + Optical Earth-Imaging Satellite",
+        "url": "https://galaxeye.space"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Bios] Pedigree: IIT Madras",
+        "url": "https://galaxeye.space"
+      }
+    ],
+    "corridor_fit": true,
+    "portfolio_gap_fit": false,
+    "conflict_with": {
+      "portfolio_company": "Example: Hyperspectral EO Satellite Bet",
+      "sector": "Hyperspectral & multi-sensor Earth-imaging satellites"
+    },
+    "bull_case": "All-weather orbital ISR fusion.",
+    "what_could_break": "Triggers example portfolio conflict rule for Earth-imaging satellites.",
+    "contact": "",
+    "warm_path": "",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "desk": "Desk E",
+    "signal_score": 21,
+    "signal_count": 2
+  },
+  {
+    "id": "co-chempilot",
+    "norm_key": "chempilot",
+    "type": "company",
+    "label": "ChemPilot.ai",
+    "name": "ChemPilot.ai",
+    "pillar": "physical",
+    "sector_id": "phy-space-materials",
+    "sector_name": "Space, Aero & Specialty/Chip Materials",
+    "stage": "Accelerator",
+    "tier": "Conflict Flagged",
+    "one_liner": "AI-accelerated discovery for defense materials and specialty chemicals.",
+    "summary": "AI-accelerated discovery for defense materials and specialty chemicals.",
+    "plain_problem": "",
+    "claimed_vs_verified": "",
+    "website": "https://www.ycombinator.com/companies",
+    "location": "",
+    "batch": "",
+    "founders": [],
+    "pedigree_tags": [],
+    "signal_types": [
+      "accelerator_batch"
+    ],
+    "signals": [
+      {
+        "type": "accelerator_batch",
+        "detail": "AI Defense Materials Discovery (Conflict-Filter Test Case)",
+        "url": "https://www.ycombinator.com/companies",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "sources": [
+      {
+        "label": "AI Defense Materials Discovery (Conflict-Filter Test Case)",
+        "url": "https://www.ycombinator.com/companies",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Registry] AI Defense Materials Discovery (Conflict-Filter Test Case)",
+        "url": "https://www.ycombinator.com/companies"
+      }
+    ],
+    "corridor_fit": false,
+    "portfolio_gap_fit": false,
+    "conflict_with": {
+      "portfolio_company": "Example: AI Materials Discovery Bet",
+      "sector": "AI for semiconductor/defence materials discovery"
+    },
+    "bull_case": "Strong AI-for-materials tailwind.",
+    "what_could_break": "Triggers example portfolio conflict rule for AI materials discovery.",
+    "contact": "",
+    "warm_path": "",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "desk": "Desk E",
+    "signal_score": 0,
+    "signal_count": 1
+  },
+  {
+    "id": "co-etherealx",
+    "norm_key": "etherealx",
+    "type": "company",
+    "label": "EtherealX",
+    "name": "EtherealX",
+    "pillar": "physical",
+    "sector_id": "phy-space-materials",
+    "sector_name": "Space, Aero & Specialty/Chip Materials",
+    "stage": "Seed",
+    "tier": "Conflict Flagged",
+    "one_liner": "Ex-ISRO engineers in Bengaluru developing a reusable launch vehicle and proprietary liquid rocket propulsion.",
+    "summary": "Ex-ISRO engineers in Bengaluru developing a reusable launch vehicle and proprietary liquid rocket propulsion.",
+    "plain_problem": "",
+    "claimed_vs_verified": "",
+    "website": "https://etherealx.space",
+    "location": "",
+    "batch": "",
+    "founders": [],
+    "pedigree_tags": [],
+    "signal_types": [
+      "early_coverage"
+    ],
+    "signals": [
+      {
+        "type": "early_coverage",
+        "detail": "Bengaluru Deep Tech \u2014 Reusable Launch Vehicle & Propulsion",
+        "url": "https://etherealx.space",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bengaluru Deep Tech \u2014 Reusable Launch Vehicle & Propulsion",
+        "url": "https://etherealx.space",
+        "desk": "Clock A \u00b7 Public Registry"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "[Clock A \u00b7 Public Registry] Bengaluru Deep Tech \u2014 Reusable Launch Vehicle & Propulsion",
+        "url": "https://etherealx.space"
+      }
+    ],
+    "corridor_fit": true,
+    "portfolio_gap_fit": false,
+    "conflict_with": {
+      "portfolio_company": "Example: Aerospace Propulsion Bet",
+      "sector": "Aerospace propulsion & reaction engines"
+    },
+    "bull_case": "Indigenous propulsion engineering talent.",
+    "what_could_break": "Triggers example portfolio conflict rule for aerospace propulsion + high capex.",
+    "contact": "",
+    "warm_path": "",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "desk": "Desk E",
+    "signal_score": 0,
+    "signal_count": 1
+  },
+  {
+    "id": "sector-ent-models-data",
+    "type": "layer",
+    "label": "Desk A: Models, Post-Training & RL Data Layer",
+    "pillar": "enterprise",
+    "sector_id": "ent-models-data",
+    "portfolio_gap": false,
+    "gap_note": "Post-training & RL environments, edge/small domain models, synthetic/human eval infrastructure, and startups riding new lab-training waves."
+  },
+  {
+    "id": "sector-ent-db-compute",
+    "type": "layer",
+    "label": "Desk B: Databases, Storage, Kernels & Compute Infra",
+    "pillar": "enterprise",
+    "sector_id": "ent-db-compute",
+    "portfolio_gap": true,
+    "gap_note": "Agent-native databases/branching state, CUDA/Triton/compiler factories, GPU memory virtualization, low-level C/C++/Rust systems engines."
+  },
+  {
+    "id": "sector-ent-agents-cyber",
+    "type": "layer",
+    "label": "Desk C: Enterprise Agents, DevTools & Cyber Governance",
+    "pillar": "enterprise",
+    "sector_id": "ent-agents-cyber",
+    "portfolio_gap": true,
+    "gap_note": "Agent control/governance layers, AI-native cyber defense & autonomous pentesting, hardware/EDA design agents, full-stack execution engines (never thin wrappers)."
+  },
+  {
+    "id": "sector-phy-defense-ew",
+    "type": "layer",
+    "label": "Desk D: Defense, EW & Battlefield Autonomy",
+    "pillar": "physical",
+    "sector_id": "phy-defense-ew",
+    "portfolio_gap": true,
+    "gap_note": "GPS/RF-denied onboard autonomy brains, low-cost radar/optical counter-drone seekers, sensor-fusion OS, jam-proof comms, and battlefield-proven architectures."
+  },
+  {
+    "id": "sector-phy-space-materials",
+    "type": "layer",
+    "label": "Desk E: Space, Aero & Specialty/Chip Materials",
+    "pillar": "physical",
+    "sector_id": "phy-space-materials",
+    "portfolio_gap": false,
+    "gap_note": "Orbital power/compute, novel aero propulsion, non-Chinese rare-earth magnets, energetics, semiconductor packaging/thermal materials."
+  },
+  {
+    "id": "sector-phy-robotics-industrials",
+    "type": "layer",
+    "label": "Desk F: Robotics, Industrial Machinery, Motors & Hardware",
+    "pillar": "physical",
+    "sector_id": "phy-robotics-industrials",
+    "portfolio_gap": true,
+    "gap_note": "Non-Chinese actuators & BLDC/servo motors, CNC & factory automation, robot teleoperation/failure-recovery layers, embedded/FPGA industrial hardware."
+  },
+  {
+    "id": "grant-public-launch-real-time-control-guardrail",
+    "type": "grant",
+    "label": "Public Launch \u2014 Real-Time Control & Guardrails for AI Ag",
+    "source_url": "https://stacktrace.ai"
+  },
+  {
+    "id": "founder-stacktrace-founding-team",
+    "type": "founder",
+    "label": "Stacktrace Founding Team",
+    "profile_url": "https://stacktrace.ai",
+    "company": "Stacktrace"
+  },
+  {
+    "id": "grant-public-launch-ai-coding-agent-for-c-c",
+    "type": "grant",
+    "label": "Public Launch \u2014 AI Coding Agent for C, C++ & CUDA Verifi",
+    "source_url": "https://byteask.ai/"
+  },
+  {
+    "id": "founder-byteask-founding-team",
+    "type": "founder",
+    "label": "ByteAsk Founding Team",
+    "profile_url": "https://byteask.ai/",
+    "company": "ByteAsk"
+  },
+  {
+    "id": "grant-public-launch-database-sandboxes-for-ai-age",
+    "type": "grant",
+    "label": "Public Launch \u2014 Database Sandboxes for AI Agents",
+    "source_url": "https://tryardent.com"
+  },
+  {
+    "id": "grant-launch-yc-onboard-offline-nvidia-jetson-aut",
+    "type": "grant",
+    "label": "Launch YC \u2014 Onboard Offline NVIDIA Jetson Autonomy Softw",
+    "source_url": "https://www.ycombinator.com/launches/XEX-degla-your-intent-onboard-autonomous-execution"
+  },
+  {
+    "id": "founder-pratik-phadte",
+    "type": "founder",
+    "label": "Pratik Phadte",
+    "profile_url": "https://github.com/pratikPhadte",
+    "company": "Degla Inc"
+  },
+  {
+    "id": "founder-aziz-hanafi",
+    "type": "founder",
+    "label": "Aziz Hanafi",
+    "profile_url": "https://degla.ai",
+    "company": "Degla Inc"
+  },
+  {
+    "id": "grant-hardware-agnostic-counter-uas-operating-syste",
+    "type": "grant",
+    "label": "Hardware-Agnostic Counter-UAS Operating System",
+    "source_url": "https://surtrdefense.com"
+  },
+  {
+    "id": "grant-low-cost-radar-seekers-for-counter-uas-interc",
+    "type": "grant",
+    "label": "Low-Cost Radar Seekers for Counter-UAS Interceptors",
+    "source_url": "https://vernius.systems"
+  },
+  {
+    "id": "grant-quick-turn-non-chinese-robot-actuators-dron",
+    "type": "grant",
+    "label": "Quick-Turn Non-Chinese Robot Actuators & Drone Motors",
+    "source_url": "https://openactuation.com"
+  },
+  {
+    "id": "grant-ai-defense-materials-discovery-conflict-filt",
+    "type": "grant",
+    "label": "AI Defense Materials Discovery (Conflict-Filter Test Cas",
+    "source_url": "https://www.ycombinator.com/companies"
+  },
+  {
+    "id": "grant-iit-madras-spinout-synchronized-sar-optic",
+    "type": "grant",
+    "label": "IIT Madras Spinout \u2014 Synchronized SAR + Optical Earth-Im",
+    "source_url": "https://galaxeye.space"
+  },
+  {
+    "id": "founder-suyash-singh",
+    "type": "founder",
+    "label": "Suyash Singh",
+    "profile_url": "https://galaxeye.space",
+    "company": "GalaxEye Space"
+  },
+  {
+    "id": "grant-india-idex-radar-electronic-warfare-signa",
+    "type": "grant",
+    "label": "India iDEX \u2014 Radar & Electronic Warfare Signal Processin",
+    "source_url": "https://constelli.com"
+  },
+  {
+    "id": "grant-iisc-bengaluru-spinout-idex-jam-proof-mil",
+    "type": "grant",
+    "label": "IISc Bengaluru Spinout + iDEX \u2014 Jam-Proof Millimeter-Wav",
+    "source_url": "https://astrome.co"
+  },
+  {
+    "id": "grant-idex-naval-grant-autonomous-underwater-rovs",
+    "type": "grant",
+    "label": "iDEX Naval Grant \u2014 Autonomous Underwater ROVs",
+    "source_url": "https://eyerov.com"
+  },
+  {
+    "id": "grant-bengaluru-deep-tech-reusable-launch-vehicle",
+    "type": "grant",
+    "label": "Bengaluru Deep Tech \u2014 Reusable Launch Vehicle & Propulsi",
+    "source_url": "https://etherealx.space"
+  },
+  {
+    "id": "port-example-ai-materials-discovery-bet",
+    "type": "portfolio",
+    "label": "Conflict: Example: AI Materials Discovery Bet",
+    "sector": "AI for semiconductor/defence materials discovery"
+  },
+  {
+    "id": "port-example-hyperspectral-eo-satellite-bet",
+    "type": "portfolio",
+    "label": "Conflict: Example: Hyperspectral EO Satellite Bet",
+    "sector": "Hyperspectral & multi-sensor Earth-imaging satellites"
+  },
+  {
+    "id": "port-example-aerospace-propulsion-bet",
+    "type": "portfolio",
+    "label": "Conflict: Example: Aerospace Propulsion Bet",
+    "sector": "Aerospace propulsion & reaction engines"
+  }
+]

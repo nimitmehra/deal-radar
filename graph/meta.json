@@ -1,0 +1,30 @@
+{
+  "version": "2.0",
+  "updated_at": "2026-12-27T06:09:24.441130+00:00",
+  "run_date": "2026-12-27",
+  "corridor": "India + US/Global Deep-Tech & AI Corridor",
+  "counts": {
+    "total_nodes": 41,
+    "total_edges": 35,
+    "companies": 14,
+    "tier1_outreach": 3,
+    "tier2_radar": 1,
+    "tier3_silent": 7,
+    "conflict_flagged": 3,
+    "enterprise_companies": 3,
+    "physical_companies": 11,
+    "founders": 5,
+    "grants": 13
+  },
+  "desks_status": {
+    "yc_bookface_byo": 0,
+    "public_grants_registry": 13,
+    "github_young_repos": 25,
+    "hn_stories": 11,
+    "hf_trending_models": 12,
+    "arxiv_papers": 16,
+    "youtube_videos": 16,
+    "rss_articles": 58,
+    "watchdog_live_200": 16
+  }
+}

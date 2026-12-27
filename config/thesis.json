@@ -1,0 +1,91 @@
+{
+  "name": "Deal Radar v2 — 50/50 Venture Intelligence & Sourcing Harness",
+  "version": "2.0",
+  "corridor": "India + US/Global Deep-Tech & AI Corridor",
+  "quota_rule": "Strict 50% Enterprise AI/DB/Cyber · 50% Physical Deep Tech/Defense/Industrials",
+  "daily_tier1_cap": 3,
+  "pillars": {
+    "enterprise": {
+      "label": "Enterprise AI, Databases & Cyber (50% Quota)",
+      "weight": 0.5,
+      "sectors": [
+        {
+          "id": "ent-models-data",
+          "desk": "Desk A",
+          "name": "Models, Post-Training & RL Data Layer",
+          "portfolio_gap": false,
+          "what_we_hunt": "Post-training & RL environments, edge/small domain models, synthetic/human eval infrastructure, and startups riding new lab-training waves.",
+          "keywords": ["post-training", "reinforcement learning", "rl environment", "fine-tuning", "synthetic data", "eval harness", "small language model", "edge vlm", "voice model", "multimodal", "quantization", "distillation"]
+        },
+        {
+          "id": "ent-db-compute",
+          "desk": "Desk B",
+          "name": "Databases, Storage, Kernels & Compute Infra",
+          "portfolio_gap": true,
+          "what_we_hunt": "Agent-native databases/branching state, CUDA/Triton/compiler factories, GPU memory virtualization, low-level C/C++/Rust systems engines.",
+          "keywords": ["postgres", "database", "storage engine", "cuda", "triton kernel", "compiler", "inference engine", "gpu", "c++", "rust", "sandbox", "runtime", "distributed systems", "vector", "kv cache"]
+        },
+        {
+          "id": "ent-agents-cyber",
+          "desk": "Desk C",
+          "name": "Enterprise Agents, DevTools & Cyber Governance",
+          "portfolio_gap": true,
+          "what_we_hunt": "Agent control/governance layers, AI-native cyber defense & autonomous pentesting, hardware/EDA design agents, full-stack execution engines (never thin wrappers).",
+          "keywords": ["agent security", "agent governance", "control layer", "guardrail", "cybersecurity", "pentest", "zero-day", "vulnerability", "soc", "analog circuit", "verilog", "rtl", "eda", "erp", "coding agent"]
+        }
+      ]
+    },
+    "physical": {
+      "label": "Physical Deep Tech, Industrials, Space & Defense (50% Quota)",
+      "weight": 0.5,
+      "sectors": [
+        {
+          "id": "phy-defense-ew",
+          "desk": "Desk D",
+          "name": "Defense, EW & Battlefield Autonomy",
+          "portfolio_gap": true,
+          "what_we_hunt": "GPS/RF-denied onboard autonomy brains, low-cost radar/optical counter-drone seekers, sensor-fusion OS, jam-proof comms, and battlefield-proven architectures.",
+          "keywords": ["onboard autonomy", "gps-denied", "gps denied", "gps replacement", "counter-drone", "counter-uas", "anti-drone", "interceptor", "radar seeker", "electronic warfare", "jam-proof", "jetson", "strike drone", "fighter jet", "missile", "munitions", "naval", "maritime"]
+        },
+        {
+          "id": "phy-space-materials",
+          "desk": "Desk E",
+          "name": "Space, Aero & Specialty/Chip Materials",
+          "portfolio_gap": false,
+          "what_we_hunt": "Orbital power/compute, novel aero propulsion, non-Chinese rare-earth magnets, energetics, semiconductor packaging/thermal materials.",
+          "keywords": ["spacecraft", "orbital", "power beaming", "satellite", "aerospace", "propulsion", "rare-earth", "magnet", "battery pack", "thermal material", "semiconductor material", "composite"]
+        },
+        {
+          "id": "phy-robotics-industrials",
+          "desk": "Desk F",
+          "name": "Robotics, Industrial Machinery, Motors & Hardware",
+          "portfolio_gap": true,
+          "what_we_hunt": "Non-Chinese actuators & BLDC/servo motors, CNC & factory automation, robot teleoperation/failure-recovery layers, embedded/FPGA industrial hardware.",
+          "keywords": ["actuator", "drone motor", "electric motor", "robotics", "teleoperation", "industrial", "manufacturing", "cnc", "plc", "factory", "assembly", "fpga", "embedded", "sensor", "pcb"]
+        }
+      ]
+    }
+  },
+  "portfolio_conflicts": [
+    {
+      "portfolio_company": "Example: AI Materials Discovery Bet",
+      "sector": "AI for semiconductor/defence materials discovery",
+      "conflict_keywords": ["ai materials", "materials discovery", "defence materials", "defense materials", "chempilot", "chip cooling material"]
+    },
+    {
+      "portfolio_company": "Example: Hyperspectral EO Satellite Bet",
+      "sector": "Hyperspectral & multi-sensor Earth-imaging satellites",
+      "conflict_keywords": ["hyperspectral satellite", "hyperspectral imaging", "earth observation constellation", "earth-imaging satellite", "sar + multi-spectral", "galaxeye"]
+    },
+    {
+      "portfolio_company": "Example: Aerospace Propulsion Bet",
+      "sector": "Aerospace propulsion & reaction engines",
+      "conflict_keywords": ["reaction engine", "indigenous rocket propulsion", "liquid rocket propulsion", "reusable launch vehicle", "etherealx"]
+    }
+  ],
+  "warm_network_anchors": [
+    "<Add your university / alma mater alumni networks in config/local.json>",
+    "<Add your accelerator / founder community networks in config/local.json>",
+    "<Add your past employers or domain communities in config/local.json>"
+  ]
+}

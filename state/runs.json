@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-12-25T17:21:49Z",
+    "version": "2.0",
+    "pass": 1,
+    "verdict": "FLAG",
+    "hard_failures": 6,
+    "note": "Blind Verifier caught Watchdog wrong-domain poll (byteask.com vs byteask.ai), conflated DefenseScoop URL, Dec 22 arXiv date slip, overstated founder bio, missing staging provenance, and unexplained acronyms."
+  },
+  {
+    "timestamp": "2026-12-25T17:24:46Z",
+    "version": "2.0",
+    "pass": 2,
+    "verdict": "FLAG",
+    "hard_failures": 2,
+    "note": "All 6 Pass-1 failures fixed; Blind Verifier caught 2 final micro-slips (title precision & unsourced pilot locations)."
+  },
+  {
+    "timestamp": "2026-12-25T17:25:21Z",
+    "version": "2.0",
+    "pass": 3,
+    "verdict": "PASS",
+    "hard_failures": 0,
+    "note": "Clean 2-stage PASS (Stage-1 Python Guard + Seat 5 Isolated Blind Adversarial Verifier)."
+  }
+]

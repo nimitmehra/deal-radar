@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.tmp
+
+# Never commit raw authenticated collector dumps (e.g. YC Bookface), scratch pads, or personal configs
+staging/*.json
+staging/scratch/
+graph/snapshots/*.json
+config/local.json
+briefs/*-private*

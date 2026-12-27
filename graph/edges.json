@@ -1,0 +1,282 @@
+[
+  {
+    "id": "e-1",
+    "source": "co-stacktrace",
+    "target": "grant-public-launch-real-time-control-guardrail",
+    "relation": "AWARDED_OR_PILOTED",
+    "source_url": "https://stacktrace.ai",
+    "note": "Public Launch \u2014 Real-Time Control & Guardrails for AI Agents"
+  },
+  {
+    "id": "e-2",
+    "source": "co-stacktrace",
+    "target": "founder-stacktrace-founding-team",
+    "relation": "FOUNDED_BY",
+    "source_url": "https://stacktrace.ai",
+    "note": "Founder"
+  },
+  {
+    "id": "e-3",
+    "source": "co-byteask",
+    "target": "grant-public-launch-ai-coding-agent-for-c-c",
+    "relation": "AWARDED_OR_PILOTED",
+    "source_url": "https://byteask.ai/",
+    "note": "Public Launch \u2014 AI Coding Agent for C, C++ & CUDA Verification"
+  },
+  {
+    "id": "e-4",
+    "source": "co-byteask",
+    "target": "founder-byteask-founding-team",
+    "relation": "FOUNDED_BY",
+    "source_url": "https://byteask.ai/",
+    "note": "Founder"
+  },
+  {
+    "id": "e-5",
+    "source": "co-ardent",
+    "target": "grant-public-launch-database-sandboxes-for-ai-age",
+    "relation": "AWARDED_OR_PILOTED",
+    "source_url": "https://tryardent.com",
+    "note": "Public Launch \u2014 Database Sandboxes for AI Agents"
+  },
+  {
+    "id": "e-6",
+    "source": "co-degla",
+    "target": "grant-launch-yc-onboard-offline-nvidia-jetson-aut",
+    "relation": "AWARDED_OR_PILOTED",
+    "source_url": "https://www.ycombinator.com/launches/XEX-degla-your-intent-onboard-autonomous-execution",
+    "note": "Launch YC \u2014 Onboard Offline NVIDIA Jetson Autonomy Software"
+  },
+  {
+    "id": "e-7",
+    "source": "co-degla",
+    "target": "founder-pratik-phadte",
+    "relation": "FOUNDED_BY",
+    "source_url": "https://github.com/pratikPhadte",
+    "note": "Founder"
+  },
+  {
+    "id": "e-8",
+    "source": "co-degla",
+    "target": "founder-aziz-hanafi",
+    "relation": "FOUNDED_BY",
+    "source_url": "https://degla.ai",
+    "note": "Founder"
+  },
+  {
+    "id": "e-9",
+    "source": "co-surtrdefense",
+    "target": "grant-hardware-agnostic-counter-uas-operating-syste",
+    "relation": "AWARDED_OR_PILOTED",
+    "source_url": "https://surtrdefense.com",
+    "note": "Hardware-Agnostic Counter-UAS Operating System"
+  },
+  {
+    "id": "e-10",
+    "source": "co-vernius",
+    "target": "grant-low-cost-radar-seekers-for-counter-uas-interc",
+    "relation": "AWARDED_OR_PILOTED",
+    "source_url": "https://vernius.systems",
+    "note": "Low-Cost Radar Seekers for Counter-UAS Interceptors"
+  },
+  {
+    "id": "e-11",
+    "source": "co-openactuation",
+    "target": "grant-quick-turn-non-chinese-robot-actuators-dron",
+    "relation": "AWARDED_OR_PILOTED",
+    "source_url": "https://openactuation.com",
+    "note": "Quick-Turn Non-Chinese Robot Actuators & Drone Motors"
+  },
+  {
+    "id": "e-12",
+    "source": "co-chempilot",
+    "target": "grant-ai-defense-materials-discovery-conflict-filt",
+    "relation": "AWARDED_OR_PILOTED",
+    "source_url": "https://www.ycombinator.com/companies",
+    "note": "AI Defense Materials Discovery (Conflict-Filter Test Case)"
+  },
+  {
+    "id": "e-13",
+    "source": "co-galaxeye",
+    "target": "grant-iit-madras-spinout-synchronized-sar-optic",
+    "relation": "AWARDED_OR_PILOTED",
+    "source_url": "https://galaxeye.space",
+    "note": "IIT Madras Spinout \u2014 Synchronized SAR + Optical Earth-Imaging Satellite"
+  },
+  {
+    "id": "e-14",
+    "source": "co-galaxeye",
+    "target": "founder-suyash-singh",
+    "relation": "FOUNDED_BY",
+    "source_url": "https://galaxeye.space",
+    "note": "Founder"
+  },
+  {
+    "id": "e-15",
+    "source": "co-constelli",
+    "target": "grant-india-idex-radar-electronic-warfare-signa",
+    "relation": "AWARDED_OR_PILOTED",
+    "source_url": "https://constelli.com",
+    "note": "India iDEX \u2014 Radar & Electronic Warfare Signal Processing"
+  },
+  {
+    "id": "e-16",
+    "source": "co-astrome",
+    "target": "grant-iisc-bengaluru-spinout-idex-jam-proof-mil",
+    "relation": "AWARDED_OR_PILOTED",
+    "source_url": "https://astrome.co",
+    "note": "IISc Bengaluru Spinout + iDEX \u2014 Jam-Proof Millimeter-Wave Comms"
+  },
+  {
+    "id": "e-17",
+    "source": "co-eyerov",
+    "target": "grant-idex-naval-grant-autonomous-underwater-rovs",
+    "relation": "AWARDED_OR_PILOTED",
+    "source_url": "https://eyerov.com",
+    "note": "iDEX Naval Grant \u2014 Autonomous Underwater ROVs"
+  },
+  {
+    "id": "e-18",
+    "source": "co-etherealx",
+    "target": "grant-bengaluru-deep-tech-reusable-launch-vehicle",
+    "relation": "AWARDED_OR_PILOTED",
+    "source_url": "https://etherealx.space",
+    "note": "Bengaluru Deep Tech \u2014 Reusable Launch Vehicle & Propulsion"
+  },
+  {
+    "id": "e-19",
+    "source": "co-stacktrace",
+    "target": "sector-ent-agents-cyber",
+    "relation": "IN_SECTOR",
+    "source_url": "https://stacktrace.ai",
+    "note": "Enterprise Agents, DevTools & Cyber Governance"
+  },
+  {
+    "id": "e-20",
+    "source": "co-byteask",
+    "target": "sector-ent-db-compute",
+    "relation": "IN_SECTOR",
+    "source_url": "https://byteask.ai/",
+    "note": "Databases, Storage, Kernels & Compute Infra"
+  },
+  {
+    "id": "e-21",
+    "source": "co-ardent",
+    "target": "sector-ent-db-compute",
+    "relation": "IN_SECTOR",
+    "source_url": "https://tryardent.com",
+    "note": "Databases, Storage, Kernels & Compute Infra"
+  },
+  {
+    "id": "e-22",
+    "source": "co-degla",
+    "target": "sector-phy-defense-ew",
+    "relation": "IN_SECTOR",
+    "source_url": "https://www.ycombinator.com/launches/XEX-degla-your-intent-onboard-autonomous-execution",
+    "note": "Defense, EW & Battlefield Autonomy"
+  },
+  {
+    "id": "e-23",
+    "source": "co-surtrdefense",
+    "target": "sector-phy-defense-ew",
+    "relation": "IN_SECTOR",
+    "source_url": "https://surtrdefense.com",
+    "note": "Defense, EW & Battlefield Autonomy"
+  },
+  {
+    "id": "e-24",
+    "source": "co-vernius",
+    "target": "sector-phy-defense-ew",
+    "relation": "IN_SECTOR",
+    "source_url": "https://vernius.systems",
+    "note": "Defense, EW & Battlefield Autonomy"
+  },
+  {
+    "id": "e-25",
+    "source": "co-openactuation",
+    "target": "sector-phy-robotics-industrials",
+    "relation": "IN_SECTOR",
+    "source_url": "https://openactuation.com",
+    "note": "Robotics, Industrial Machinery, Motors & Hardware"
+  },
+  {
+    "id": "e-26",
+    "source": "co-chempilot",
+    "target": "port-example-ai-materials-discovery-bet",
+    "relation": "CONFLICTS_WITH",
+    "source_url": "",
+    "note": "Overlaps Example: AI Materials Discovery Bet"
+  },
+  {
+    "id": "e-27",
+    "source": "co-chempilot",
+    "target": "sector-phy-space-materials",
+    "relation": "IN_SECTOR",
+    "source_url": "https://www.ycombinator.com/companies",
+    "note": "Space, Aero & Specialty/Chip Materials"
+  },
+  {
+    "id": "e-28",
+    "source": "co-galaxeye",
+    "target": "port-example-hyperspectral-eo-satellite-bet",
+    "relation": "CONFLICTS_WITH",
+    "source_url": "",
+    "note": "Overlaps Example: Hyperspectral EO Satellite Bet"
+  },
+  {
+    "id": "e-29",
+    "source": "co-galaxeye",
+    "target": "sector-phy-space-materials",
+    "relation": "IN_SECTOR",
+    "source_url": "https://galaxeye.space",
+    "note": "Space, Aero & Specialty/Chip Materials"
+  },
+  {
+    "id": "e-30",
+    "source": "co-constelli",
+    "target": "sector-phy-defense-ew",
+    "relation": "IN_SECTOR",
+    "source_url": "https://constelli.com",
+    "note": "Defense, EW & Battlefield Autonomy"
+  },
+  {
+    "id": "e-31",
+    "source": "co-astrome",
+    "target": "sector-phy-defense-ew",
+    "relation": "IN_SECTOR",
+    "source_url": "https://astrome.co",
+    "note": "Defense, EW & Battlefield Autonomy"
+  },
+  {
+    "id": "e-32",
+    "source": "co-eyerov",
+    "target": "sector-phy-defense-ew",
+    "relation": "IN_SECTOR",
+    "source_url": "https://eyerov.com",
+    "note": "Defense, EW & Battlefield Autonomy"
+  },
+  {
+    "id": "e-33",
+    "source": "co-etherealx",
+    "target": "port-example-aerospace-propulsion-bet",
+    "relation": "CONFLICTS_WITH",
+    "source_url": "",
+    "note": "Overlaps Example: Aerospace Propulsion Bet"
+  },
+  {
+    "id": "e-34",
+    "source": "co-etherealx",
+    "target": "sector-phy-space-materials",
+    "relation": "IN_SECTOR",
+    "source_url": "https://etherealx.space",
+    "note": "Space, Aero & Specialty/Chip Materials"
+  },
+  {
+    "id": "e-35",
+    "source": "co-goatrobotics",
+    "target": "sector-phy-robotics-industrials",
+    "relation": "IN_SECTOR",
+    "source_url": "https://www.youtube.com/watch?v=jMgiJSzv0mM",
+    "note": "Robotics, Industrial Machinery, Motors & Hardware"
+  }
+]

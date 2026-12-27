@@ -1,0 +1,104 @@
+{
+  "updated_at": "2026-12-25",
+  "quota": "50% Enterprise AI/DB/Cyber · 50% Physical Deep Tech/Defense/Industrials",
+  "theses": [
+    {
+      "id": "th-ent-models-edge",
+      "pillar": "enterprise",
+      "sector_id": "ent-models-data",
+      "sector_name": "Models, Post-Training & RL Data Layer",
+      "title": "Compact 30B–35B Sparse MoE Vision-Language Models Are Unlocking Edge & Local Execution",
+      "lifecycle": "Budget Unlocked",
+      "direction": "Strengthening",
+      "plain_english": "New open-weight models trending on Hugging Face right now (Qwen4-35B-A3B, DeepSeek-V4.1-Flash, Muse-Glimmer-1.5-30B, NVIDIA Nemotron-Cascade-3-30B-A3B) activate only 3B–7B parameters per token while matching much larger models. Day-0 quantization from Unsloth makes running strong vision-language reasoning on a single workstation or Jetson edge box practical today.",
+      "what_breaks_or_dies": "Generic API-wrapper startups charging steep markups for basic text routing lose moat fast; winners own proprietary RL environments, edge integration, or domain evaluation.",
+      "evidence": [
+        {"label": "HF Trending: Qwen/Qwen4-35B-A3B (11,694 likes)", "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"},
+        {"label": "HF Trending: deepseek-ai/DeepSeek-V4.1-Flash-1214", "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"},
+        {"label": "HF Trending: unsloth/Muse-Glimmer-1.5-30B-GGUF", "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"}
+      ]
+    },
+    {
+      "id": "th-ent-db-kernels",
+      "pillar": "enterprise",
+      "sector_id": "ent-db-compute",
+      "sector_name": "Databases, Storage, Kernels & Compute Infra",
+      "title": "AI Agents Are Creating Two New Systems Layers: Agent-Native DB Sandboxes & Verified Low-Level Code Factories",
+      "lifecycle": "Early Builders",
+      "direction": "Strengthening",
+      "plain_english": "When hundreds of autonomous agents write and test code at once, ordinary production databases choke on branching state, and ordinary LLMs hallucinate subtle C++/CUDA bugs. This week saw ClickHouse hit a $25B valuation, arXiv papers on multi-agent DBMS operations (Scout, CloudDBOpsBench), GPU MODE lectures on formalizing NVIDIA PTX kernels in Lean, and YC builders launching database sandboxes (Ardent) and verified C/C++/CUDA factories (ByteAsk).",
+      "what_breaks_or_dies": "Thin IDE autocomplete wrappers get squeezed by frontier coding agents; real value shifts to compiler/toolchain verification loops and instant database branching.",
+      "evidence": [
+        {"label": "GPU MODE: Formalizing PTX in Lean (Dec 2026)", "url": "https://www.youtube.com/watch?v=zeSDiyvGtyA"},
+        {"label": "GPU MODE: Together Compiler [Simran Arora]", "url": "https://www.youtube.com/watch?v=t6vpcfz7THc"},
+        {"label": "TechCrunch: ClickHouse raises $500M at $25B (Dec 14, 2026)", "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"},
+        {"label": "arXiv (Dec 24): Scout Multi-Agent Bug Finding for DBMS", "url": "http://arxiv.org/abs/2612.40654v1"}
+      ]
+    },
+    {
+      "id": "th-ent-agent-cyber",
+      "pillar": "enterprise",
+      "sector_id": "ent-agents-cyber",
+      "sector_name": "Enterprise Agents, DevTools & Cyber Governance",
+      "title": "December 2026 Inflection: AI-Driven Cyberattacks Are Forcing Mandatory Agent Guardrails & Control Planes",
+      "lifecycle": "Budget Unlocked",
+      "direction": "Rapidly Strengthening",
+      "plain_english": "Every enterprise and regulator just hit the same wall simultaneously: Cloudflare reported a 3,000% jump in cyberattack response calls in December as AI hacking accelerated, an open-source AI pentester (BaaRai/ARTEX) hit 52k GitHub stars in 77 days, India's MeitY proposed rules for agents handling payments and data, and the Pentagon unveiled its new AI-focused cyber strategy. Enterprises cannot deploy autonomous agents in production without a real-time steering and guardrail layer.",
+      "what_breaks_or_dies": "Static prompt-filter regexes fail against cross-carrier pluggable agent attacks (Dec 24 arXiv); winners enforce runtime action boundaries and identity mediation.",
+      "evidence": [
+        {"label": "TechCrunch (Dec 23): Cloudflare 3,000% jump in AI cyberattack response calls", "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"},
+        {"label": "Inc42: MeitY proposes rules for AI agents making payments & sharing data", "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"},
+        {"label": "GitHub Velocity: BaaRai/ARTEX AI pentesting (4,766 stars/wk)", "url": "https://github.com/BaaRai/ARTEX"},
+        {"label": "arXiv (Dec 24): Cross-Carrier Composition Attacks in Pluggable Agent Harnesses", "url": "http://arxiv.org/abs/2612.41397v1"}
+      ]
+    },
+    {
+      "id": "th-phy-offline-autonomy",
+      "pillar": "physical",
+      "sector_id": "phy-defense-ew",
+      "sector_name": "Defense, EW & Battlefield Autonomy",
+      "title": "Comms-Denied & Satellite-Independent Onboard Autonomy Is Now Non-Negotiable",
+      "lifecycle": "Budget Unlocked",
+      "direction": "Rapidly Strengthening",
+      "plain_english": "Electronic jamming already killed standard radio/GPS drones in Ukraine and Operation Sindoor. This month Breaking Defense confirmed even satellite links (Starshield) can be throttled over contract disputes, while the US Air Force stood up Autowarcom to unify drone autonomy. Militaries now demand hardware-agnostic onboard autonomy brains (running locally on edge silicon like Jetson) and cheap radar/optical seekers that work with zero external link.",
+      "what_breaks_or_dies": "Pure drone airframe assemblers dependent on Chinese components or continuous operator RF links are structurally obsolete in both Indian DAP and US DoD tenders.",
+      "evidence": [
+        {"label": "Breaking Defense (Dec 2026): SpaceX acknowledges slowing Ukrainian Starshield speeds", "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/"},
+        {"label": "DefenseScoop (Dec 23): Air Force unifies drone & robotics work + Autowarcom", "url": "https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work/"},
+        {"label": "Launch YC (Nov 2026): Degla Inc onboard Jetson offline drone autonomy", "url": "https://www.ycombinator.com/launches/XEX-degla-your-intent-onboard-autonomous-execution"}
+      ]
+    },
+    {
+      "id": "th-phy-space-materials",
+      "pillar": "physical",
+      "sector_id": "phy-space-materials",
+      "sector_name": "Space, Aero & Specialty/Chip Materials",
+      "title": "Physical Bottlenecks on AI & Space (Data-Center Water/Heat, Domestic ASICs & Rare-Earth Magnets) Are Driving Hard-Tech Formation",
+      "lifecycle": "Early Builders",
+      "direction": "Strengthening",
+      "plain_english": "AI data centers and defense supply chains are colliding with physical limits—water cooling, chip heat, sovereign ASIC packaging, and DFARS/non-Chinese rare-earth magnets. RuntimeBRT just spotlighted Indian hardware solving data-center water consumption (Dec 23), SpaceNews covered Spirit Electronics + ForwardEdge domestic ASIC alignment, and YC S26/F26 cohorts include domestic recycled rare-earth magnet makers (Mass Magnetics) and orbital laser power beaming (Central Blue).",
+      "what_breaks_or_dies": "Note strict portfolio conflict hygiene: always cross-check AI materials discovery and Earth-imaging satellite startups against your configured fund conflicts in config/local.json.",
+      "evidence": [
+        {"label": "RuntimeBRT (Dec 23): This Machine Solves the Data Center Water Problem", "url": "https://www.youtube.com/watch?v=iA_d66cQmK4"},
+        {"label": "SpaceNews: Spirit Electronics aligns with ForwardEdge ASIC for domestic chips", "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/"},
+        {"label": "TechCrunch (Dec 17): India's deep tech ambitions collide with VCs' risk appetite", "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"}
+      ]
+    },
+    {
+      "id": "th-phy-robotics-motors",
+      "pillar": "physical",
+      "sector_id": "phy-robotics-industrials",
+      "sector_name": "Robotics, Industrial Machinery, Motors & Hardware",
+      "title": "Industrial Robotics & Non-Chinese Motors/Actuators Are Moving From Demos Into Real Indian & US Factory Floors",
+      "lifecycle": "Early Builders",
+      "direction": "Strengthening",
+      "plain_english": "Across Tier-2 Indian manufacturing hubs (like Coimbatore) and US industrial corridors, real physical-AI deployment is bottlenecked by two unglamorous problems: affordable non-Chinese actuators/motors and keeping 99%-accurate robots running when edge failures happen. Circuit Digest just filmed a real robotics factory tour in Coimbatore (Goat Robotics, Dec 24), Inc42 mapped India's physical AI opportunity beyond drones, and YC F26/S26 teams are building quick-turn motors/actuators (Open Actuation, Silica) and robot teleoperation recovery layers (Deploy Robotics, Aktoria).",
+      "what_breaks_or_dies": "Flashy humanoid demos with zero factory uptime fail; startups owning motor/actuator BOM or real-time teleoperation recovery capture sticky industrial budgets.",
+      "evidence": [
+        {"label": "Circuit Digest (Dec 24): We Visited a Robotics Factory in Coimbatore | Goat Robotics", "url": "https://www.youtube.com/watch?v=jMgiJSzv0mM"},
+        {"label": "Inc42: Beyond Drones and Warehouses — Where India's Physical AI Opportunity Lies", "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/"},
+        {"label": "Public Hardware Builders: Open Actuation (Drone Motors & Actuators)", "url": "https://openactuation.com"}
+      ]
+    }
+  ]
+}
